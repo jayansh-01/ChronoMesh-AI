@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Testing cache
+.pytest_cache/
+
+# Model cache
+.cache/
