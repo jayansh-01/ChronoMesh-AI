@@ -53,6 +53,21 @@ def initialize_database():
             ON memories(subject, predicate, status)
         """)
 
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS memory_events (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                old_memory_id INTEGER,
+                new_memory_id INTEGER NOT NULL,
+                action TEXT NOT NULL,
+                reason TEXT NOT NULL,
+                created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+                FOREIGN KEY(old_memory_id)
+                    REFERENCES memories(id),
+                FOREIGN KEY(new_memory_id)
+                    REFERENCES memories(id)
+            )
+        """)
+
         conn.commit()
 
         print("ChronoMesh database initialized successfully.")
