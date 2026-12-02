@@ -1,5 +1,5 @@
 
-from backend.database import get_all_memories
+from core.temporal import get_valid_memories
 
 from core.embeddings import (
     generate_embedding,
@@ -7,8 +7,16 @@ from core.embeddings import (
 )
 
 
-def semantic_search(query, top_k=5):
-    """Retrieve memories based on semantic similarity."""
+def semantic_search(
+    query,
+    top_k=5,
+    as_of=None,
+    context=None,
+    subject=None,
+    predicate=None,
+    min_similarity=0.30
+):
+    """Retrieve relevant and temporally valid memories."""
 
     if not query.strip():
         raise ValueError("Query cannot be empty.")
@@ -16,7 +24,15 @@ def semantic_search(query, top_k=5):
     if top_k <= 0:
         raise ValueError("top_k must be positive.")
 
-    memories = get_all_memories()
+    if not -1 <= min_similarity <= 1:
+        raise ValueError("Invalid similarity threshold.")
+
+    memories = get_valid_memories(
+        as_of=as_of,
+        context=context,
+        subject=subject,
+        predicate=predicate
+    )
 
     if not memories:
         return []
@@ -36,14 +52,23 @@ def semantic_search(query, top_k=5):
             memory_vector
         )
 
+        if similarity < min_similarity:
+            continue
+
         result = dict(memory)
 
         result["similarity"] = similarity
 
+        # Combine semantic relevance and stored confidence.
+        result["ranking_score"] = (
+            0.8 * similarity
+            + 0.2 * memory["confidence"]
+        )
+
         results.append(result)
 
     results.sort(
-        key=lambda item: item["similarity"],
+        key=lambda item: item["ranking_score"],
         reverse=True
     )
 
