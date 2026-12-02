@@ -11,7 +11,9 @@ SINGLE_VALUE_PREDICATES = {
     "ram capacity",
     "operating system",
     "residence",
-    "database version"
+    "database version",
+    "preferred language",
+    "project status"
 }
 
 
