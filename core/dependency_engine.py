@@ -154,10 +154,40 @@ def add_dependency(
         conn.close()
 
 
-def analyze_impact(memory_id):
+
+def analyze_impact(memory_id, conn=None):
     """Find memories potentially affected by a change."""
 
-    graph = build_dependency_graph()
+    if conn is None:
+
+        graph = build_dependency_graph()
+
+    else:
+
+        graph = nx.DiGraph()
+
+        table = conn.execute("""
+            SELECT name FROM sqlite_master
+            WHERE type = 'table'
+            AND name = 'memory_dependencies'
+        """).fetchone()
+
+        if table is not None:
+
+            rows = conn.execute("""
+                SELECT dependent_memory_id,
+                       required_memory_id,
+                       reason
+                FROM memory_dependencies
+            """).fetchall()
+
+            for row in rows:
+
+                graph.add_edge(
+                    row["dependent_memory_id"],
+                    row["required_memory_id"],
+                    reason=row["reason"]
+                )
 
     if memory_id not in graph:
 
@@ -185,6 +215,7 @@ def analyze_impact(memory_id):
         "total_affected": len(all_affected),
         "review_required": bool(all_affected)
     }
+
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ from datetime import date
 
 from backend.database import get_connection
 from core.decision_engine import make_decision
+from core.dependency_engine import analyze_impact
 
 
 def process_memory(
@@ -78,6 +79,8 @@ def process_memory(
         old_id = None
         decision = {}
 
+        impact_report = None
+
         if existing:
 
             old_id = existing["id"]
@@ -92,12 +95,17 @@ def process_memory(
 
             if action == "REPLACE":
 
+                impact_report = analyze_impact(
+                  old_id,
+                  conn=conn
+                )
+
                 conn.execute("""
-                    UPDATE memories
-                    SET status = 'historical',
-                        valid_to = ?
-                    WHERE id = ?
-                """, (valid_from, old_id))
+                 UPDATE memories
+                 SET status = 'historical',
+                  valid_to = ?
+                  WHERE id = ?
+                """, (valid_from, old_id))    
 
             elif action == "MODIFY":
 
@@ -188,16 +196,18 @@ def process_memory(
         conn.commit()
 
         return {
-            **decision,
-            "memory_id": memory_id,
-            "old_memory_id": old_id,
-            "action": action,
-            "reason": reason,
-            "status": (
-                "active" if status == "supporting"
-                else status
-            )
-        }
+    **decision,
+    "memory_id": memory_id,
+    "old_memory_id": old_id,
+    "action": action,
+    "reason": reason,
+    "status": (
+        "active" if status == "supporting"
+        else status
+    ),
+    "dependency_impact": impact_report
+       }
+    
 
     except Exception:
         conn.rollback()
