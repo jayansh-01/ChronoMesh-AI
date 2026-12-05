@@ -1,4 +1,5 @@
 
+from core.source_reliability import calculate_source_confidence
 from datetime import date
 
 from core.fact_extractor import extract_fact
@@ -72,4 +73,38 @@ def ingest_memory(
     return {
         **result,
         "fact": fact
+    }
+
+
+
+def ingest_with_reliability(
+    text,
+    source,
+    source_type="unknown",
+    verified=False,
+    correct_claims=0,
+    incorrect_claims=0,
+    reference_date=None,
+    confirm_update=False
+):
+    """Ingest a memory using estimated source reliability."""
+
+    reliability = calculate_source_confidence(
+        source_type=source_type,
+        verified=verified,
+        correct_claims=correct_claims,
+        incorrect_claims=incorrect_claims
+    )
+
+    result = ingest_memory(
+        text=text,
+        source=source,
+        confidence=reliability["confidence"],
+        reference_date=reference_date,
+        confirm_update=confirm_update
+    )
+
+    return {
+        **result,
+        "source_reliability": reliability
     }
