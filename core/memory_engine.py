@@ -4,6 +4,7 @@ from datetime import date
 from backend.database import get_connection
 from core.decision_engine import make_decision
 from core.dependency_engine import analyze_impact
+from core.provenance import record_evidence
 
 
 def process_memory(
@@ -192,22 +193,40 @@ def process_memory(
                 action,
                 reason
             ))
+            
+        evidence_types = {
+            "CREATE": "original",
+            "MODIFY": "supporting",
+            "REPLACE": "replacement",
+            "REJECT": "conflicting",
+            "COEXIST": "coexisting"
+        }
+
+        evidence_id = record_evidence(
+            conn=conn,
+            memory_id=memory_id,
+            source=new_memory["source"],
+            evidence=new_memory["content"],
+            confidence=confidence,
+            evidence_type=evidence_types[action],
+            valid_from=valid_from
+        )
 
         conn.commit()
 
         return {
-    **decision,
-    "memory_id": memory_id,
-    "old_memory_id": old_id,
-    "action": action,
-    "reason": reason,
-    "status": (
-        "active" if status == "supporting"
-        else status
-    ),
-    "dependency_impact": impact_report
-       }
-    
+            **decision,
+            "memory_id": memory_id,
+            "old_memory_id": old_id,
+            "action": action,
+            "reason": reason,
+            "status": (
+                "active" if status == "supporting"
+                else status
+            ),
+            "dependency_impact": impact_report,
+            "evidence_id": evidence_id
+        }
 
     except Exception:
         conn.rollback()
