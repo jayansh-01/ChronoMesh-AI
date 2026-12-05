@@ -1,9 +1,11 @@
 
+
 import json
 import networkx as nx
 
 from backend import database
 from core.memory_engine import get_memory_events
+from core.dependency_engine import get_dependencies
 
 
 STATUS_COLORS = {
@@ -14,14 +16,23 @@ STATUS_COLORS = {
 }
 
 
-def build_memory_graph(memories=None, events=None):
-    """Construct a graph from stored memories and audit events."""
+def build_memory_graph(
+    memories=None,
+    events=None,
+    dependencies=None
+):
+    """Construct a graph from memories, events and dependencies."""
+
+    use_database = memories is None
 
     if memories is None:
         memories = database.get_all_memories()
 
     if events is None:
-        events = get_memory_events()
+        events = get_memory_events() if use_database else []
+
+    if dependencies is None:
+        dependencies = get_dependencies() if use_database else []
 
     graph = nx.MultiDiGraph()
 
@@ -130,8 +141,34 @@ def build_memory_graph(memories=None, events=None):
                 label=relationship,
                 reason=event["reason"]
             )
+        # Add persistent dependency relationships.
+    for dependency in dependencies:
 
-    return graph
+        dependent_node = (
+            f"memory:{dependency['dependent_memory_id']}"
+        )
+
+        required_node = (
+            f"memory:{dependency['required_memory_id']}"
+        )
+
+        if (
+            dependent_node not in graph
+            or required_node not in graph
+        ):
+            continue
+
+        graph.add_edge(
+            dependent_node,
+            required_node,
+            relationship="DEPENDS_ON",
+            label="Depends on",
+            reason=dependency["reason"]
+        )
+
+    return graph        
+
+    
 
 
 def get_graph_statistics(graph):
