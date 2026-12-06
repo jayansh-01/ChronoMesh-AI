@@ -120,26 +120,44 @@ def make_decision(existing, new, nli_result=None):
         and nli_confidence >= 0.80
     )
 
+    
     if conflict:
 
-        if (
-            new_date > old_date
-            and new_confidence >= 0.80
+        trusted_update = (
+            new_confidence >= 0.80
             and new_confidence >= old_confidence
             and new.get("is_update", False)
-        ):
+        )
 
-            return result(
-                "REPLACE",
-                "A newer, trusted update supersedes "
-                "the existing memory."
-            )
+        if trusted_update:
+
+            if new_date > old_date:
+
+                return result(
+                    "REPLACE",
+                    "A newer, trusted update supersedes "
+                    "the existing memory."
+                )
+
+            if (
+                new_date == old_date
+                and new_confidence > old_confidence
+                and structured_conflict
+            ):
+
+                return result(
+                    "REPLACE",
+                    "A trusted same-day explicit update "
+                    "with higher source confidence "
+                    "supersedes the existing memory."
+                )
 
         return result(
             "REJECT",
             "Conflicting information requires "
             "additional verification."
         )
+
 
     # Supporting information or duplicate fact.
     if same_object:

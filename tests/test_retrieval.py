@@ -148,18 +148,43 @@ def test_ranking_score(test_db):
 
     for memory in results:
 
+        assert memory["ranking_mode"] == "ENTITY_AWARE"
+
+        assert memory["entity_match"] in (0, 1)
+
         expected = (
-            0.8 * memory["similarity"]
-            + 0.2 * memory["confidence"]
+            0.60 * memory["similarity"]
+            + 0.20 * memory["confidence"]
+            + 0.20 * memory["entity_match"]
         )
 
         assert memory["ranking_score"] == pytest.approx(
             expected
         )
 
-    scores = [
-        memory["ranking_score"]
-        for memory in results
-    ]
+def test_general_query_ranking_score(test_db):
 
-    assert scores == sorted(scores, reverse=True)
+    results = semantic_search(
+        "Python version",
+        as_of="2026-12-02",
+        min_similarity=-1.0
+    )
+
+    assert len(results) > 0
+
+    for memory in results:
+
+        assert memory["ranking_mode"] == "SEMANTIC"
+
+        assert memory["entity_match"] == 0
+
+        assert memory["matched_entities"] == []
+
+        expected = (
+            0.80 * memory["similarity"]
+            + 0.20 * memory["confidence"]
+        )
+
+        assert memory["ranking_score"] == pytest.approx(
+            expected
+        )

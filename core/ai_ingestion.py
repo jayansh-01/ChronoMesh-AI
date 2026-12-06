@@ -17,6 +17,19 @@ _pending_confirmations = {}
 
 _pending_lock = Lock()
 
+def validate_session_id(session_id):
+    """Validate an optional confirmation owner."""
+
+    if session_id is None:
+        return
+
+    if (
+        not isinstance(session_id, str)
+        or not session_id.strip()
+        or len(session_id) > 256
+    ):
+        raise ValueError("Invalid session ID.")
+
 
 def validate_source(source, confidence):
     """Validate source information before ingestion."""
@@ -56,8 +69,15 @@ def remove_expired_confirmations():
         del _pending_confirmations[token]
 
 
-def create_confirmation(extraction, source, confidence):
-    """Store an isolated snapshot of the reviewed fact."""
+def create_confirmation(
+    extraction,
+    source,
+    confidence,
+    session_id=None
+):
+    """Store a reviewed fact with session ownership."""
+
+    validate_session_id(session_id)
 
     token = token_urlsafe(32)
 
@@ -65,6 +85,7 @@ def create_confirmation(extraction, source, confidence):
         "extraction": deepcopy(extraction),
         "source": source,
         "confidence": confidence,
+        "session_id": session_id,
         "expires_at": (
             monotonic() + CONFIRMATION_TIMEOUT
         )
@@ -134,11 +155,16 @@ def ingest_hybrid_memory(
     source,
     confidence=0.5,
     reference_date=None,
-    allow_ai=True
+    allow_ai=True,
+    session_id=None
 ):
     """Extract information and enforce confirmation."""
 
+    validate_session_id(session_id)
+
     validate_source(source, confidence)
+
+    
 
     source = source.strip()
 
@@ -187,9 +213,10 @@ def ingest_hybrid_memory(
     if confirmation_required:
 
         token = create_confirmation(
-            extraction,
-            source,
-            confidence
+        extraction,
+        source,
+        confidence,
+        session_id=session_id
         )
 
         return {
@@ -251,11 +278,17 @@ def ingest_hybrid_memory(
         extraction,
         source,
         confidence
+
     )
 
 
-def confirm_hybrid_memory(confirmation_token):
-    """Process the exact previously reviewed candidate."""
+def consume_confirmation(
+    confirmation_token,
+    session_id=None
+):
+    """Validate ownership and atomically consume a token."""
+
+    validate_session_id(session_id)
 
     if (
         not isinstance(confirmation_token, str)
@@ -270,20 +303,44 @@ def confirm_hybrid_memory(confirmation_token):
 
         remove_expired_confirmations()
 
-        record = _pending_confirmations.pop(
-            confirmation_token,
-            None
+        record = _pending_confirmations.get(
+            confirmation_token
         )
 
-    if record is None:
+        if record is None:
 
-        raise ValueError(
-            "Confirmation token is invalid, expired "
-            "or already used."
+            raise ValueError(
+                "Confirmation token is invalid, expired "
+                "or already used."
+            )
+
+        if record["session_id"] != session_id:
+
+            raise ValueError(
+                "Confirmation token is invalid for "
+                "the current session."
+            )
+
+        # Consume only after successful ownership validation.
+        return _pending_confirmations.pop(
+            confirmation_token
         )
+
+
+
+
+def confirm_hybrid_memory(
+    confirmation_token,
+    session_id=None
+):
+    """Process the exact reviewed candidate."""
+
+    record = consume_confirmation(
+        confirmation_token,
+        session_id=session_id
+    )
 
     # No second extraction or LLM generation.
-    # Process the original reviewed snapshot.
 
     result = store_extraction(
         record["extraction"],
@@ -297,33 +354,18 @@ def confirm_hybrid_memory(confirmation_token):
     }
 
 
-def cancel_hybrid_memory(confirmation_token):
-    """Discard an unconfirmed memory candidate."""
 
-    if (
-        not isinstance(confirmation_token, str)
-        or not confirmation_token.strip()
-    ):
 
-        raise ValueError(
-            "Invalid confirmation token."
-        )
+def cancel_hybrid_memory(
+    confirmation_token,
+    session_id=None
+):
+    """Discard a candidate owned by the current session."""
 
-    with _pending_lock:
-
-        remove_expired_confirmations()
-
-        record = _pending_confirmations.pop(
-            confirmation_token,
-            None
-        )
-
-    if record is None:
-
-        raise ValueError(
-            "Confirmation token is invalid, expired "
-            "or already used."
-        )
+    consume_confirmation(
+        confirmation_token,
+        session_id=session_id
+    )
 
     return {
         "action": "CANCELLED",
@@ -338,6 +380,8 @@ def cancel_hybrid_memory(confirmation_token):
     }
 
 
+
+
 def ingest_hybrid_with_reliability(
     text,
     source,
@@ -346,9 +390,12 @@ def ingest_hybrid_with_reliability(
     correct_claims=0,
     incorrect_claims=0,
     reference_date=None,
-    allow_ai=True
+    allow_ai=True,
+    session_id=None
 ):
     """Combine hybrid extraction with source reliability."""
+
+    validate_session_id(session_id)
 
     reliability = calculate_source_confidence(
         source_type=source_type,
@@ -362,10 +409,12 @@ def ingest_hybrid_with_reliability(
         source=source,
         confidence=reliability["confidence"],
         reference_date=reference_date,
-        allow_ai=allow_ai
+        allow_ai=allow_ai,
+        session_id=session_id
     )
 
     return {
         **result,
         "source_reliability": reliability
     }
+
