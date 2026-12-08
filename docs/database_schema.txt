@@ -1,0 +1,179 @@
+CHRONOMESH AI DATABASE SCHEMA
+============================================================
+
+============================================================
+INDEX: idx_evidence_memory
+============================================================
+CREATE INDEX idx_evidence_memory
+        ON memory_evidence(memory_id)
+    
+
+============================================================
+INDEX: idx_memory_lookup
+============================================================
+CREATE INDEX idx_memory_lookup
+            ON memories(subject, predicate, status)
+        
+
+============================================================
+TABLE: memories
+============================================================
+CREATE TABLE memories (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                subject TEXT NOT NULL,
+                predicate TEXT NOT NULL,
+                object TEXT NOT NULL,
+                content TEXT NOT NULL,
+                source TEXT NOT NULL,
+                confidence REAL DEFAULT 0.5
+                    CHECK(confidence BETWEEN 0 AND 1),
+                context TEXT DEFAULT 'general',
+                valid_from TEXT NOT NULL,
+                valid_to TEXT,
+                status TEXT DEFAULT 'active'
+                    CHECK(status IN (
+                        'active',
+                        'historical',
+                        'conflicting',
+                        'rejected'
+                    )),
+                created_at TEXT DEFAULT CURRENT_TIMESTAMP
+            )
+
+COLUMN INFORMATION
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'subject', 'TEXT', 1, None, 0)
+(2, 'predicate', 'TEXT', 1, None, 0)
+(3, 'object', 'TEXT', 1, None, 0)
+(4, 'content', 'TEXT', 1, None, 0)
+(5, 'source', 'TEXT', 1, None, 0)
+(6, 'confidence', 'REAL', 0, '0.5', 0)
+(7, 'context', 'TEXT', 0, "'general'", 0)
+(8, 'valid_from', 'TEXT', 1, None, 0)
+(9, 'valid_to', 'TEXT', 0, None, 0)
+(10, 'status', 'TEXT', 0, "'active'", 0)
+(11, 'created_at', 'TEXT', 0, 'CURRENT_TIMESTAMP', 0)
+
+FOREIGN KEYS
+
+INDEXES
+(0, 'idx_memory_lookup', 0, 'c', 0)
+[(0, 1, 'subject'), (1, 2, 'predicate'), (2, 10, 'status')]
+
+============================================================
+TABLE: memory_dependencies
+============================================================
+CREATE TABLE memory_dependencies (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                dependent_memory_id INTEGER NOT NULL,
+                required_memory_id INTEGER NOT NULL,
+                reason TEXT NOT NULL,
+                created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+
+                FOREIGN KEY(dependent_memory_id)
+                    REFERENCES memories(id),
+
+                FOREIGN KEY(required_memory_id)
+                    REFERENCES memories(id),
+
+                UNIQUE(
+                    dependent_memory_id,
+                    required_memory_id
+                ),
+
+                CHECK(
+                    dependent_memory_id != required_memory_id
+                )
+            )
+
+COLUMN INFORMATION
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'dependent_memory_id', 'INTEGER', 1, None, 0)
+(2, 'required_memory_id', 'INTEGER', 1, None, 0)
+(3, 'reason', 'TEXT', 1, None, 0)
+(4, 'created_at', 'TEXT', 0, 'CURRENT_TIMESTAMP', 0)
+
+FOREIGN KEYS
+(0, 0, 'memories', 'required_memory_id', 'id', 'NO ACTION', 'NO ACTION', 'NONE')
+(1, 0, 'memories', 'dependent_memory_id', 'id', 'NO ACTION', 'NO ACTION', 'NONE')
+
+INDEXES
+(0, 'sqlite_autoindex_memory_dependencies_1', 1, 'u', 0)
+[(0, 1, 'dependent_memory_id'), (1, 2, 'required_memory_id')]
+
+============================================================
+TABLE: memory_events
+============================================================
+CREATE TABLE memory_events (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                old_memory_id INTEGER,
+                new_memory_id INTEGER NOT NULL,
+                action TEXT NOT NULL,
+                reason TEXT NOT NULL,
+                created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+                FOREIGN KEY(old_memory_id)
+                    REFERENCES memories(id),
+                FOREIGN KEY(new_memory_id)
+                    REFERENCES memories(id)
+            )
+
+COLUMN INFORMATION
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'old_memory_id', 'INTEGER', 0, None, 0)
+(2, 'new_memory_id', 'INTEGER', 1, None, 0)
+(3, 'action', 'TEXT', 1, None, 0)
+(4, 'reason', 'TEXT', 1, None, 0)
+(5, 'created_at', 'TEXT', 0, 'CURRENT_TIMESTAMP', 0)
+
+FOREIGN KEYS
+(0, 0, 'memories', 'new_memory_id', 'id', 'NO ACTION', 'NO ACTION', 'NONE')
+(1, 0, 'memories', 'old_memory_id', 'id', 'NO ACTION', 'NO ACTION', 'NONE')
+
+INDEXES
+
+============================================================
+TABLE: memory_evidence
+============================================================
+CREATE TABLE memory_evidence (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            memory_id INTEGER NOT NULL,
+            source TEXT NOT NULL,
+            evidence TEXT NOT NULL,
+            confidence REAL NOT NULL
+                CHECK(confidence BETWEEN 0 AND 1),
+            evidence_type TEXT NOT NULL
+                CHECK(evidence_type IN (
+                    'original',
+                    'supporting',
+                    'conflicting',
+                    'replacement',
+                    'coexisting'
+                )),
+            valid_from TEXT NOT NULL,
+            created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+
+            FOREIGN KEY(memory_id)
+                REFERENCES memories(id)
+        )
+
+COLUMN INFORMATION
+(0, 'id', 'INTEGER', 0, None, 1)
+(1, 'memory_id', 'INTEGER', 1, None, 0)
+(2, 'source', 'TEXT', 1, None, 0)
+(3, 'evidence', 'TEXT', 1, None, 0)
+(4, 'confidence', 'REAL', 1, None, 0)
+(5, 'evidence_type', 'TEXT', 1, None, 0)
+(6, 'valid_from', 'TEXT', 1, None, 0)
+(7, 'created_at', 'TEXT', 0, 'CURRENT_TIMESTAMP', 0)
+
+FOREIGN KEYS
+(0, 0, 'memories', 'memory_id', 'id', 'NO ACTION', 'NO ACTION', 'NONE')
+
+INDEXES
+(0, 'idx_evidence_memory', 0, 'c', 0)
+[(0, 1, 'memory_id')]
+
+===== DATABASE HEALTH =====
+SQLite version: 3.45.3
+Integrity: [('ok',)]
+Foreign key violations: 0

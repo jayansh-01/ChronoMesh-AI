@@ -1,0 +1,133 @@
+{
+  "scenario": "Project Orion Infrastructure Management",
+  "total_operations": 6,
+  "passed_operations": 6,
+  "failed_operations": 0,
+  "operations": [
+    {
+      "step": 1,
+      "content": "Server Delta has 32 GB RAM.",
+      "expected_action": "CREATE",
+      "actual_action": "CREATE",
+      "reason": "No relevant active memories found.",
+      "passed": true
+    },
+    {
+      "step": 2,
+      "content": "Server Atlas uses Python 3.12.",
+      "expected_action": "MODIFY",
+      "actual_action": "MODIFY",
+      "reason": "Information supports an existing fact. Source: Independent deployment verification. Evidence: Server Atlas uses Python 3.12.",
+      "passed": true
+    },
+    {
+      "step": 3,
+      "content": "Server Atlas migrated to Python 3.13.",
+      "expected_action": "REPLACE",
+      "actual_action": "REPLACE",
+      "reason": "A newer, trusted update supersedes the existing memory.",
+      "passed": true
+    },
+    {
+      "step": 4,
+      "content": "Server Atlas uses Python 3.14.",
+      "expected_action": "CREATE",
+      "actual_action": "CREATE",
+      "reason": "No relevant active memories found.",
+      "passed": true
+    },
+    {
+      "step": 5,
+      "content": "Server Atlas uses Python 3.10.",
+      "expected_action": "REJECT",
+      "actual_action": "REJECT",
+      "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+      "passed": true
+    },
+    {
+      "step": 7,
+      "content": "Server Atlas used Python 3.11.",
+      "expected_action": "COEXIST",
+      "actual_action": "COEXIST",
+      "reason": "Older information should be preserved as historical evidence.",
+      "passed": true
+    }
+  ],
+  "memory_state": [
+    {
+      "id": 20,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.11",
+      "context": "production",
+      "confidence": 0.9,
+      "valid_from": "2026-08-01",
+      "valid_to": "2026-09-01",
+      "status": "historical"
+    },
+    {
+      "id": 1,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.12",
+      "context": "production",
+      "confidence": 0.94,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-11-01",
+      "status": "historical"
+    },
+    {
+      "id": 9,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.14",
+      "context": "testing",
+      "confidence": 0.93,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.13",
+      "context": "production",
+      "confidence": 0.98,
+      "valid_from": "2026-11-01",
+      "valid_to": null,
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.14",
+      "context": "development",
+      "confidence": 0.93,
+      "valid_from": "2026-11-05",
+      "valid_to": null,
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.10",
+      "context": "production",
+      "confidence": 0.35,
+      "valid_from": "2026-12-01",
+      "valid_to": null,
+      "status": "conflicting"
+    }
+  ],
+  "state_checks": {
+    "Historical Python 3.12": true,
+    "Active Python 3.13": true,
+    "Testing Python 3.14 preserved": true,
+    "Development Python 3.14 preserved": true,
+    "Untrusted Python 3.10 not active": true,
+    "Database integrity": true,
+    "Foreign key consistency": true
+  }
+}

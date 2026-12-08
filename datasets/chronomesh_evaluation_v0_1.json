@@ -1,0 +1,999 @@
+{
+  "dataset_version": "0.1",
+  "name": "ChronoMesh AI development evaluation",
+  "notes": [
+    "Synthetic, author-labelled development cases; not an independent held-out benchmark.",
+    "Review labels before freezing. Do not tune on the final held-out set.",
+    "Retrieval validity is half-open [valid_from, valid_to); conflicting/rejected claims are not accepted answers.",
+    "NLI labels are directional from premise to hypothesis. Decision labels describe the intended current policy, not independently verified truth.",
+    "Retrieval corpus IDs are fixture identifiers; map to actual database IDs during evaluation."
+  ],
+  "fact_extraction": [
+    {
+      "id": "EX001",
+      "text": "Server Atlas uses Python 3.11.",
+      "expected": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX002",
+      "text": "Server Birch runs Python 3.12.",
+      "expected": {
+        "subject": "Server Birch",
+        "predicate": "python version",
+        "object": "3.12"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX003",
+      "text": "Server Cedar has 32 GB of RAM.",
+      "expected": {
+        "subject": "Server Cedar",
+        "predicate": "ram capacity",
+        "object": "32 GB"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX004",
+      "text": "Server Delta runs Ubuntu.",
+      "expected": {
+        "subject": "Server Delta",
+        "predicate": "operating system",
+        "object": "Ubuntu"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX005",
+      "text": "Project Aurora is completed.",
+      "expected": {
+        "subject": "Project Aurora",
+        "predicate": "project status",
+        "object": "completed"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX006",
+      "text": "Project Beacon is pending.",
+      "expected": {
+        "subject": "Project Beacon",
+        "predicate": "project status",
+        "object": "pending"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX007",
+      "text": "Mira lives in Pune.",
+      "expected": {
+        "subject": "Mira",
+        "predicate": "residence",
+        "object": "Pune"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX008",
+      "text": "Nikhil prefers Java.",
+      "expected": {
+        "subject": "Nikhil",
+        "predicate": "preferred language",
+        "object": "Java"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX009",
+      "text": "Server Elm has 64 GB of RAM.",
+      "expected": {
+        "subject": "Server Elm",
+        "predicate": "ram capacity",
+        "object": "64 GB"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX010",
+      "text": "Server Fir runs Fedora.",
+      "expected": {
+        "subject": "Server Fir",
+        "predicate": "operating system",
+        "object": "Fedora"
+      },
+      "group": "direct"
+    },
+    {
+      "id": "EX011",
+      "text": "Python 3.13 is installed on Server Grove.",
+      "expected": {
+        "subject": "Server Grove",
+        "predicate": "python version",
+        "object": "3.13"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX012",
+      "text": "The operating system on Server Hazel is Debian.",
+      "expected": {
+        "subject": "Server Hazel",
+        "predicate": "operating system",
+        "object": "Debian"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX013",
+      "text": "Server Indigo is equipped with 16 GB of RAM.",
+      "expected": {
+        "subject": "Server Indigo",
+        "predicate": "ram capacity",
+        "object": "16 GB"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX014",
+      "text": "Project Juniper has been completed.",
+      "expected": {
+        "subject": "Project Juniper",
+        "predicate": "project status",
+        "object": "completed"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX015",
+      "text": "Riya resides in Ranchi.",
+      "expected": {
+        "subject": "Riya",
+        "predicate": "residence",
+        "object": "Ranchi"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX016",
+      "text": "Arun prefers Python as his programming language.",
+      "expected": {
+        "subject": "Arun",
+        "predicate": "preferred language",
+        "object": "Python"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX017",
+      "text": "Server Kilo uses Python 3.12.",
+      "expected": {
+        "subject": "Server Kilo",
+        "predicate": "python version",
+        "object": "3.12"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX018",
+      "text": "The RAM capacity of Server Lotus is 128 GB.",
+      "expected": {
+        "subject": "Server Lotus",
+        "predicate": "ram capacity",
+        "object": "128 GB"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX019",
+      "text": "Project Maple is pending.",
+      "expected": {
+        "subject": "Project Maple",
+        "predicate": "project status",
+        "object": "pending"
+      },
+      "group": "variation"
+    },
+    {
+      "id": "EX020",
+      "text": "Server Nova runs Windows.",
+      "expected": {
+        "subject": "Server Nova",
+        "predicate": "operating system",
+        "object": "Windows"
+      },
+      "group": "variation"
+    }
+  ],
+  "contradiction_detection": [
+    {
+      "id": "NL001",
+      "premise": "Server Atlas uses Python 3.11.",
+      "hypothesis": "Server Atlas uses Python 3.11.",
+      "expected": "entailment"
+    },
+    {
+      "id": "NL002",
+      "premise": "Server Birch runs Ubuntu.",
+      "hypothesis": "Ubuntu is the operating system of Server Birch.",
+      "expected": "entailment"
+    },
+    {
+      "id": "NL003",
+      "premise": "Project Aurora is completed.",
+      "hypothesis": "Project Aurora is completed.",
+      "expected": "entailment"
+    },
+    {
+      "id": "NL004",
+      "premise": "Mira lives in Pune.",
+      "hypothesis": "Mira resides in Pune.",
+      "expected": "entailment"
+    },
+    {
+      "id": "NL005",
+      "premise": "Server Cedar has 32 GB of RAM.",
+      "hypothesis": "Server Cedar has 32 GB of RAM.",
+      "expected": "entailment"
+    },
+    {
+      "id": "NL006",
+      "premise": "Server Atlas uses Python 3.11.",
+      "hypothesis": "Server Atlas does not use Python 3.11.",
+      "expected": "contradiction"
+    },
+    {
+      "id": "NL007",
+      "premise": "Project Aurora is completed.",
+      "hypothesis": "Project Aurora is not completed.",
+      "expected": "contradiction"
+    },
+    {
+      "id": "NL008",
+      "premise": "Mira lives in Pune.",
+      "hypothesis": "Mira does not live in Pune.",
+      "expected": "contradiction"
+    },
+    {
+      "id": "NL009",
+      "premise": "Server Birch runs Ubuntu.",
+      "hypothesis": "Server Birch does not run Ubuntu.",
+      "expected": "contradiction"
+    },
+    {
+      "id": "NL010",
+      "premise": "Server Cedar has 32 GB of RAM.",
+      "hypothesis": "Server Cedar does not have 32 GB of RAM.",
+      "expected": "contradiction"
+    },
+    {
+      "id": "NL011",
+      "premise": "Server Atlas uses Python 3.11.",
+      "hypothesis": "Server Birch uses Python 3.12.",
+      "expected": "neutral"
+    },
+    {
+      "id": "NL012",
+      "premise": "Server Atlas uses Python 3.11.",
+      "hypothesis": "Server Atlas has 32 GB of RAM.",
+      "expected": "neutral"
+    },
+    {
+      "id": "NL013",
+      "premise": "Mira lives in Pune.",
+      "hypothesis": "Mira prefers Java.",
+      "expected": "neutral"
+    },
+    {
+      "id": "NL014",
+      "premise": "Project Aurora is completed.",
+      "hypothesis": "Project Beacon is pending.",
+      "expected": "neutral"
+    },
+    {
+      "id": "NL015",
+      "premise": "Server Cedar has 32 GB of RAM.",
+      "hypothesis": "Server Cedar runs Ubuntu.",
+      "expected": "neutral"
+    }
+  ],
+  "memory_decisions": [
+    {
+      "id": "DE001",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "MODIFY"
+    },
+    {
+      "id": "DE002",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.95,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "MODIFY"
+    },
+    {
+      "id": "DE003",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-11-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "MODIFY"
+    },
+    {
+      "id": "DE004",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.98,
+        "valid_from": "2026-11-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REPLACE"
+    },
+    {
+      "id": "DE005",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.13",
+        "content": "Server Atlas — python version: 3.13 (production).",
+        "context": "production",
+        "confidence": 0.99,
+        "valid_from": "2026-10-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REPLACE"
+    },
+    {
+      "id": "DE006",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-11-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REPLACE"
+    },
+    {
+      "id": "DE007",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REJECT"
+    },
+    {
+      "id": "DE008",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.3,
+        "valid_from": "2026-11-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REJECT"
+    },
+    {
+      "id": "DE009",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.99,
+        "valid_from": "2026-11-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REJECT"
+    },
+    {
+      "id": "DE010",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.12",
+        "content": "Server Atlas — python version: 3.12 (production).",
+        "context": "production",
+        "confidence": 0.85,
+        "valid_from": "2026-11-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "REJECT"
+    },
+    {
+      "id": "DE011",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.9",
+        "content": "Server Atlas — python version: 3.9 (production).",
+        "context": "production",
+        "confidence": 0.99,
+        "valid_from": "2026-09-01",
+        "is_update": true,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "COEXIST"
+    },
+    {
+      "id": "DE012",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.13",
+        "content": "Server Atlas — python version: 3.13 (testing).",
+        "context": "testing",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "COEXIST"
+    },
+    {
+      "id": "DE013",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Birch",
+        "predicate": "python version",
+        "object": "3.13",
+        "content": "Server Birch — python version: 3.13 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "COEXIST"
+    },
+    {
+      "id": "DE014",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "operating system",
+        "object": "Ubuntu",
+        "content": "Server Atlas — operating system: Ubuntu (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "COEXIST"
+    },
+    {
+      "id": "DE015",
+      "existing": {
+        "subject": "Server Atlas",
+        "predicate": "python version",
+        "object": "3.11",
+        "content": "Server Atlas — python version: 3.11 (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "new": {
+        "subject": "Server Atlas",
+        "predicate": "ram capacity",
+        "object": "32 GB",
+        "content": "Server Atlas — ram capacity: 32 GB (production).",
+        "context": "production",
+        "confidence": 0.9,
+        "valid_from": "2026-10-01",
+        "is_update": false,
+        "source": "Synthetic evaluation source"
+      },
+      "expected_action": "COEXIST"
+    }
+  ],
+  "retrieval_corpus": [
+    {
+      "id": "M01",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.10",
+      "content": "Server Atlas — python version: 3.10 (production).",
+      "context": "production",
+      "status": "historical",
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-10-01",
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M02",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.11",
+      "content": "Server Atlas — python version: 3.11 (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M03",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.13",
+      "content": "Server Atlas — python version: 3.13 (testing).",
+      "context": "testing",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M04",
+      "subject": "Server Birch",
+      "predicate": "python version",
+      "object": "3.12",
+      "content": "Server Birch — python version: 3.12 (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M05",
+      "subject": "Server Atlas",
+      "predicate": "ram capacity",
+      "object": "32 GB",
+      "content": "Server Atlas — ram capacity: 32 GB (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M06",
+      "subject": "Server Birch",
+      "predicate": "operating system",
+      "object": "Ubuntu",
+      "content": "Server Birch — operating system: Ubuntu (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M07",
+      "subject": "Project Aurora",
+      "predicate": "project status",
+      "object": "pending",
+      "content": "Project Aurora — project status: pending (production).",
+      "context": "production",
+      "status": "historical",
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-11-01",
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M08",
+      "subject": "Project Aurora",
+      "predicate": "project status",
+      "object": "completed",
+      "content": "Project Aurora — project status: completed (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-11-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M09",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.14",
+      "content": "Server Atlas — python version: 3.14 (production).",
+      "context": "production",
+      "status": "conflicting",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M10",
+      "subject": "Mira",
+      "predicate": "residence",
+      "object": "Pune",
+      "content": "Mira — residence: Pune (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M11",
+      "subject": "Server Atlas",
+      "predicate": "operating system",
+      "object": "Fedora",
+      "content": "Server Atlas — operating system: Fedora (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    },
+    {
+      "id": "M12",
+      "subject": "Project Beacon",
+      "predicate": "project status",
+      "object": "pending",
+      "content": "Project Beacon — project status: pending (production).",
+      "context": "production",
+      "status": "active",
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "confidence": 0.95,
+      "source": "Synthetic evaluation source"
+    }
+  ],
+  "retrieval_queries": [
+    {
+      "id": "RE001",
+      "query": "What Python version does Server Atlas use in production?",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M02"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE002",
+      "query": "Which Python version runs on Server Birch?",
+      "subject": "Server Birch",
+      "predicate": "python version",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M04"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE003",
+      "query": "How much RAM does Server Atlas have?",
+      "subject": "Server Atlas",
+      "predicate": "ram capacity",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M05"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE004",
+      "query": "Which operating system runs on Server Birch?",
+      "subject": "Server Birch",
+      "predicate": "operating system",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M06"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE005",
+      "query": "Where does Mira live?",
+      "subject": "Mira",
+      "predicate": "residence",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M10"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE006",
+      "query": "What is the status of Project Beacon?",
+      "subject": "Project Beacon",
+      "predicate": "project status",
+      "context": "production",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M12"
+      ],
+      "group": "semantic"
+    },
+    {
+      "id": "RE007",
+      "query": "Which Python version did Server Atlas use on September 15, 2026?",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "context": "production",
+      "as_of": "2026-09-15",
+      "expected_memory_ids": [
+        "M01"
+      ],
+      "group": "temporal_context"
+    },
+    {
+      "id": "RE008",
+      "query": "Which Python version did Server Atlas use on October 1, 2026?",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "context": "production",
+      "as_of": "2026-10-01",
+      "expected_memory_ids": [
+        "M02"
+      ],
+      "group": "temporal_context"
+    },
+    {
+      "id": "RE009",
+      "query": "Which Python version is used in the testing environment of Server Atlas?",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "context": "testing",
+      "as_of": "2026-11-15",
+      "expected_memory_ids": [
+        "M03"
+      ],
+      "group": "temporal_context"
+    },
+    {
+      "id": "RE010",
+      "query": "What was Project Aurora’s status on October 15, 2026?",
+      "subject": "Project Aurora",
+      "predicate": "project status",
+      "context": "production",
+      "as_of": "2026-10-15",
+      "expected_memory_ids": [
+        "M07"
+      ],
+      "group": "temporal_context"
+    },
+    {
+      "id": "RE011",
+      "query": "What was Project Aurora’s status on November 1, 2026?",
+      "subject": "Project Aurora",
+      "predicate": "project status",
+      "context": "production",
+      "as_of": "2026-11-01",
+      "expected_memory_ids": [
+        "M08"
+      ],
+      "group": "temporal_context"
+    },
+    {
+      "id": "RE012",
+      "query": "What Python version did Server Atlas use on August 15, 2026?",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "context": "production",
+      "as_of": "2026-08-15",
+      "expected_memory_ids": [],
+      "group": "temporal_context"
+    }
+  ]
+}

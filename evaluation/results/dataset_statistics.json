@@ -1,0 +1,26 @@
+{
+    "dataset_version": "0.1",
+    "category_counts": {
+        "fact_extraction": 20,
+        "contradiction_detection": 15,
+        "memory_decisions": 15,
+        "retrieval_corpus": 12,
+        "retrieval_queries": 12
+    },
+    "total_cases": 62,
+    "contradiction_labels": {
+        "entailment": 5,
+        "contradiction": 5,
+        "neutral": 5
+    },
+    "decision_labels": {
+        "MODIFY": 3,
+        "REPLACE": 3,
+        "REJECT": 4,
+        "COEXIST": 5
+    },
+    "retrieval_groups": {
+        "semantic": 6,
+        "temporal_context": 6
+    }
+}

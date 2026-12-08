@@ -1,0 +1,252 @@
+{
+    "evaluation": "temporal_context_retrieval",
+    "dataset_version": "0.1",
+    "reference_date": "2026-12-05",
+    "corpus_size": 12,
+    "summary": {
+        "total_cases": 6,
+        "correct_cases": 6,
+        "incorrect_cases": 0,
+        "exact_match_accuracy": 1,
+        "answerable_cases": 5,
+        "answerable_accuracy": 1,
+        "abstention_cases": 1,
+        "abstention_accuracy": 1,
+        "contextual_cases": 6,
+        "contextual_exact_match_accuracy": 1,
+        "context_leakage_cases": 0,
+        "temporal_leakage_cases": 0,
+        "invalid_status_cases": 0,
+        "runtime_errors": 0,
+        "latency": {
+            "count": 6,
+            "average_ms": 0.14019449978756407,
+            "minimum_ms": 0.11908300803042948,
+            "maximum_ms": 0.17924999701790512,
+            "median_ms": 0.13258349645184353,
+            "p95_ms": 0.17924999701790512
+        }
+    },
+    "results": [
+        {
+            "id": "RE007",
+            "query": "Which Python version did Server Atlas use on September 15, 2026?",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "context": "production",
+            "as_of": "2026-09-15",
+            "expected_memory_ids": [
+                "M01"
+            ],
+            "retrieved_memory_ids": [
+                "M01"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 1,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.10",
+                    "content": "Server Atlas — python version: 3.10 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-09-01",
+                    "valid_to": "2026-10-01",
+                    "status": "historical",
+                    "created_at": "2026-12-06 07:04:02",
+                    "dataset_id": "M01"
+                }
+            ],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": true,
+            "latency_ms": 0.17924999701790512,
+            "error": null
+        },
+        {
+            "id": "RE008",
+            "query": "Which Python version did Server Atlas use on October 1, 2026?",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "context": "production",
+            "as_of": "2026-10-01",
+            "expected_memory_ids": [
+                "M02"
+            ],
+            "retrieved_memory_ids": [
+                "M02"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 2,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:04:02",
+                    "dataset_id": "M02"
+                }
+            ],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": true,
+            "latency_ms": 0.15291699673980474,
+            "error": null
+        },
+        {
+            "id": "RE009",
+            "query": "Which Python version is used in the testing environment of Server Atlas?",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "context": "testing",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M03"
+            ],
+            "retrieved_memory_ids": [
+                "M03"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 3,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.13",
+                    "content": "Server Atlas — python version: 3.13 (testing).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "testing",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:04:02",
+                    "dataset_id": "M03"
+                }
+            ],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": true,
+            "latency_ms": 0.1365000061923638,
+            "error": null
+        },
+        {
+            "id": "RE010",
+            "query": "What was Project Aurora’s status on October 15, 2026?",
+            "subject": "Project Aurora",
+            "predicate": "project status",
+            "context": "production",
+            "as_of": "2026-10-15",
+            "expected_memory_ids": [
+                "M07"
+            ],
+            "retrieved_memory_ids": [
+                "M07"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 7,
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "pending",
+                    "content": "Project Aurora — project status: pending (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-09-01",
+                    "valid_to": "2026-11-01",
+                    "status": "historical",
+                    "created_at": "2026-12-06 07:04:02",
+                    "dataset_id": "M07"
+                }
+            ],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": true,
+            "latency_ms": 0.12866698671132326,
+            "error": null
+        },
+        {
+            "id": "RE011",
+            "query": "What was Project Aurora’s status on November 1, 2026?",
+            "subject": "Project Aurora",
+            "predicate": "project status",
+            "context": "production",
+            "as_of": "2026-11-01",
+            "expected_memory_ids": [
+                "M08"
+            ],
+            "retrieved_memory_ids": [
+                "M08"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 8,
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-11-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:04:02",
+                    "dataset_id": "M08"
+                }
+            ],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": true,
+            "latency_ms": 0.12475000403355807,
+            "error": null
+        },
+        {
+            "id": "RE012",
+            "query": "What Python version did Server Atlas use on August 15, 2026?",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "context": "production",
+            "as_of": "2026-08-15",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [],
+            "retrieved_memories": [],
+            "missing_memory_ids": [],
+            "unexpected_memory_ids": [],
+            "context_violations": [],
+            "temporal_violations": [],
+            "status_violations": [],
+            "correct": true,
+            "has_expected_answer": false,
+            "latency_ms": 0.11908300803042948,
+            "error": null
+        }
+    ]
+}

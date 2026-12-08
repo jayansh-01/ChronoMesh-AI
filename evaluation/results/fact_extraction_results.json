@@ -1,0 +1,1179 @@
+{
+    "evaluation": "fact_extraction",
+    "dataset_version": "0.1",
+    "reference_date": "2026-12-05",
+    "total_cases": 20,
+    "baseline": {
+        "summary": {
+            "total_cases": 20,
+            "subject_accuracy": 0.85,
+            "predicate_accuracy": 0.85,
+            "object_accuracy": 0.85,
+            "exact_match_accuracy": 0.85,
+            "field_accuracy": 0.85,
+            "successful_extractions": 17,
+            "correct_extractions": 17,
+            "failed_cases": 3,
+            "rejected_extractions": 3,
+            "runtime_errors": 0,
+            "extraction_coverage": 0.85,
+            "conditional_exact_match_accuracy": 1.0,
+            "confirmation_required_count": 0,
+            "confirmation_rate": 0.0,
+            "method_distribution": {
+                "rule_based": 20
+            },
+            "successful_method_distribution": {
+                "rule_based": 17
+            },
+            "latency": {
+                "count": 20,
+                "average_ms": 0.1638083514990285,
+                "minimum_ms": 0.030625000363215804,
+                "maximum_ms": 1.3393340050242841,
+                "median_ms": 0.043374995584599674,
+                "p95_ms": 0.7861670019337907
+            }
+        },
+        "results": [
+            {
+                "id": "EX001",
+                "text": "Server Atlas uses Python 3.11.",
+                "expected": {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11"
+                },
+                "predicted": {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 1.3393340050242841,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX002",
+                "text": "Server Birch runs Python 3.12.",
+                "expected": {
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "predicted": {
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.04387499939184636,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX003",
+                "text": "Server Cedar has 32 GB of RAM.",
+                "expected": {
+                    "subject": "Server Cedar",
+                    "predicate": "ram capacity",
+                    "object": "32 GB"
+                },
+                "predicted": {
+                    "subject": "Server Cedar",
+                    "predicate": "ram capacity",
+                    "object": "32 GB"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.31091600249055773,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX004",
+                "text": "Server Delta runs Ubuntu.",
+                "expected": {
+                    "subject": "Server Delta",
+                    "predicate": "operating system",
+                    "object": "Ubuntu"
+                },
+                "predicted": {
+                    "subject": "Server Delta",
+                    "predicate": "operating system",
+                    "object": "Ubuntu"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.22020800679456443,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX005",
+                "text": "Project Aurora is completed.",
+                "expected": {
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "predicted": {
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.7861670019337907,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX006",
+                "text": "Project Beacon is pending.",
+                "expected": {
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "predicted": {
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.04512500890996307,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX007",
+                "text": "Mira lives in Pune.",
+                "expected": {
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune"
+                },
+                "predicted": {
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.032791998819448054,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX008",
+                "text": "Nikhil prefers Java.",
+                "expected": {
+                    "subject": "Nikhil",
+                    "predicate": "preferred language",
+                    "object": "Java"
+                },
+                "predicted": {
+                    "subject": "Nikhil",
+                    "predicate": "preferred language",
+                    "object": "Java"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.033042000723071396,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX009",
+                "text": "Server Elm has 64 GB of RAM.",
+                "expected": {
+                    "subject": "Server Elm",
+                    "predicate": "ram capacity",
+                    "object": "64 GB"
+                },
+                "predicted": {
+                    "subject": "Server Elm",
+                    "predicate": "ram capacity",
+                    "object": "64 GB"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.03687500429805368,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX010",
+                "text": "Server Fir runs Fedora.",
+                "expected": {
+                    "subject": "Server Fir",
+                    "predicate": "operating system",
+                    "object": "Fedora"
+                },
+                "predicted": {
+                    "subject": "Server Fir",
+                    "predicate": "operating system",
+                    "object": "Fedora"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.030625000363215804,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX011",
+                "text": "Python 3.13 is installed on Server Grove.",
+                "expected": {
+                    "subject": "Server Grove",
+                    "predicate": "python version",
+                    "object": "3.13"
+                },
+                "predicted": {},
+                "success": false,
+                "method": "rule_based",
+                "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+                "error_type": "rejected",
+                "requires_confirmation": false,
+                "latency_ms": 0.04820800677407533,
+                "subject_correct": false,
+                "predicate_correct": false,
+                "object_correct": false,
+                "exact_match": false,
+                "field_accuracy": 0.0
+            },
+            {
+                "id": "EX012",
+                "text": "The operating system on Server Hazel is Debian.",
+                "expected": {
+                    "subject": "Server Hazel",
+                    "predicate": "operating system",
+                    "object": "Debian"
+                },
+                "predicted": {},
+                "success": false,
+                "method": "rule_based",
+                "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+                "error_type": "rejected",
+                "requires_confirmation": false,
+                "latency_ms": 0.04416600859258324,
+                "subject_correct": false,
+                "predicate_correct": false,
+                "object_correct": false,
+                "exact_match": false,
+                "field_accuracy": 0.0
+            },
+            {
+                "id": "EX013",
+                "text": "Server Indigo is equipped with 16 GB of RAM.",
+                "expected": {
+                    "subject": "Server Indigo",
+                    "predicate": "ram capacity",
+                    "object": "16 GB"
+                },
+                "predicted": {
+                    "subject": "Server Indigo",
+                    "predicate": "ram capacity",
+                    "object": "16 GB"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.043624997488223016,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX014",
+                "text": "Project Juniper has been completed.",
+                "expected": {
+                    "subject": "Project Juniper",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "predicted": {
+                    "subject": "Project Juniper",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.04312499368097633,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX015",
+                "text": "Riya resides in Ranchi.",
+                "expected": {
+                    "subject": "Riya",
+                    "predicate": "residence",
+                    "object": "Ranchi"
+                },
+                "predicted": {
+                    "subject": "Riya",
+                    "predicate": "residence",
+                    "object": "Ranchi"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.03129200194962323,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX016",
+                "text": "Arun prefers Python as his programming language.",
+                "expected": {
+                    "subject": "Arun",
+                    "predicate": "preferred language",
+                    "object": "Python"
+                },
+                "predicted": {},
+                "success": false,
+                "method": "rule_based",
+                "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+                "error_type": "rejected",
+                "requires_confirmation": false,
+                "latency_ms": 0.04179199459031224,
+                "subject_correct": false,
+                "predicate_correct": false,
+                "object_correct": false,
+                "exact_match": false,
+                "field_accuracy": 0.0
+            },
+            {
+                "id": "EX017",
+                "text": "Server Kilo uses Python 3.12.",
+                "expected": {
+                    "subject": "Server Kilo",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "predicted": {
+                    "subject": "Server Kilo",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.031458999728783965,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX018",
+                "text": "The RAM capacity of Server Lotus is 128 GB.",
+                "expected": {
+                    "subject": "Server Lotus",
+                    "predicate": "ram capacity",
+                    "object": "128 GB"
+                },
+                "predicted": {
+                    "subject": "Server Lotus",
+                    "predicate": "ram capacity",
+                    "object": "128 GB"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.0473749969387427,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX019",
+                "text": "Project Maple is pending.",
+                "expected": {
+                    "subject": "Project Maple",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "predicted": {
+                    "subject": "Project Maple",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.03533301060087979,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX020",
+                "text": "Server Nova runs Windows.",
+                "expected": {
+                    "subject": "Server Nova",
+                    "predicate": "operating system",
+                    "object": "Windows"
+                },
+                "predicted": {
+                    "subject": "Server Nova",
+                    "predicate": "operating system",
+                    "object": "Windows"
+                },
+                "success": true,
+                "method": "rule_based",
+                "reason": null,
+                "error_type": null,
+                "requires_confirmation": false,
+                "latency_ms": 0.03083299088757485,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            }
+        ]
+    },
+    "hybrid": {
+        "summary": {
+            "total_cases": 20,
+            "subject_accuracy": 1,
+            "predicate_accuracy": 1,
+            "object_accuracy": 1,
+            "exact_match_accuracy": 1,
+            "field_accuracy": 1.0,
+            "successful_extractions": 20,
+            "correct_extractions": 20,
+            "failed_cases": 0,
+            "rejected_extractions": 0,
+            "runtime_errors": 0,
+            "extraction_coverage": 1.0,
+            "conditional_exact_match_accuracy": 1.0,
+            "confirmation_required_count": 4,
+            "confirmation_rate": 0.2,
+            "method_distribution": {
+                "deterministic": 17,
+                "ai": 3
+            },
+            "successful_method_distribution": {
+                "deterministic": 17,
+                "ai": 3
+            },
+            "latency": {
+                "count": 20,
+                "average_ms": 662.3136084010184,
+                "minimum_ms": 0.03441600711084902,
+                "maximum_ms": 8112.65820900735,
+                "median_ms": 0.0508539960719645,
+                "p95_ms": 3494.644458012772
+            }
+        },
+        "results": [
+            {
+                "id": "EX001",
+                "text": "Server Atlas uses Python 3.11.",
+                "expected": {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11"
+                },
+                "predicted": {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.054042000556364655,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX002",
+                "text": "Server Birch runs Python 3.12.",
+                "expected": {
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "predicted": {
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.04558399086818099,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX003",
+                "text": "Server Cedar has 32 GB of RAM.",
+                "expected": {
+                    "subject": "Server Cedar",
+                    "predicate": "ram capacity",
+                    "object": "32 GB"
+                },
+                "predicted": {
+                    "subject": "Server Cedar",
+                    "predicate": "ram capacity",
+                    "object": "32 GB"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.04429199907463044,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX004",
+                "text": "Server Delta runs Ubuntu.",
+                "expected": {
+                    "subject": "Server Delta",
+                    "predicate": "operating system",
+                    "object": "Ubuntu"
+                },
+                "predicted": {
+                    "subject": "Server Delta",
+                    "predicate": "operating system",
+                    "object": "Ubuntu"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.037125006201677024,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX005",
+                "text": "Project Aurora is completed.",
+                "expected": {
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "predicted": {
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.04333299875725061,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX006",
+                "text": "Project Beacon is pending.",
+                "expected": {
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "predicted": {
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.04104200343135744,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX007",
+                "text": "Mira lives in Pune.",
+                "expected": {
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune"
+                },
+                "predicted": {
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.0354999938281253,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX008",
+                "text": "Nikhil prefers Java.",
+                "expected": {
+                    "subject": "Nikhil",
+                    "predicate": "preferred language",
+                    "object": "Java"
+                },
+                "predicted": {
+                    "subject": "Nikhil",
+                    "predicate": "preferred language",
+                    "object": "Java"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.03441600711084902,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX009",
+                "text": "Server Elm has 64 GB of RAM.",
+                "expected": {
+                    "subject": "Server Elm",
+                    "predicate": "ram capacity",
+                    "object": "64 GB"
+                },
+                "predicted": {
+                    "subject": "Server Elm",
+                    "predicate": "ram capacity",
+                    "object": "64 GB"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.041916995542123914,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX010",
+                "text": "Server Fir runs Fedora.",
+                "expected": {
+                    "subject": "Server Fir",
+                    "predicate": "operating system",
+                    "object": "Fedora"
+                },
+                "predicted": {
+                    "subject": "Server Fir",
+                    "predicate": "operating system",
+                    "object": "Fedora"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.035250006476417184,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX011",
+                "text": "Python 3.13 is installed on Server Grove.",
+                "expected": {
+                    "subject": "Server Grove",
+                    "predicate": "python version",
+                    "object": "3.13"
+                },
+                "predicted": {
+                    "subject": "Server Grove",
+                    "predicate": "python version",
+                    "object": "3.13"
+                },
+                "success": true,
+                "method": "ai",
+                "reason": "Candidate passed strict bidirectional semantic validation.",
+                "error_type": null,
+                "validation_level": "STRICT",
+                "semantic_confidence": 0.9896661043167114,
+                "support_confidence": 0.9896661043167114,
+                "requires_confirmation": true,
+                "warnings": [],
+                "latency_ms": 8112.65820900735,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX012",
+                "text": "The operating system on Server Hazel is Debian.",
+                "expected": {
+                    "subject": "Server Hazel",
+                    "predicate": "operating system",
+                    "object": "Debian"
+                },
+                "predicted": {
+                    "subject": "Server Hazel",
+                    "predicate": "operating system",
+                    "object": "Debian"
+                },
+                "success": true,
+                "method": "ai",
+                "reason": "Candidate passed strict bidirectional semantic validation.",
+                "error_type": null,
+                "validation_level": "STRICT",
+                "semantic_confidence": 0.9931435585021973,
+                "support_confidence": 0.9931435585021973,
+                "requires_confirmation": true,
+                "warnings": [],
+                "latency_ms": 3494.644458012772,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX013",
+                "text": "Server Indigo is equipped with 16 GB of RAM.",
+                "expected": {
+                    "subject": "Server Indigo",
+                    "predicate": "ram capacity",
+                    "object": "16 GB"
+                },
+                "predicted": {
+                    "subject": "Server Indigo",
+                    "predicate": "ram capacity",
+                    "object": "16 GB"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.21712499437853694,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX014",
+                "text": "Project Juniper has been completed.",
+                "expected": {
+                    "subject": "Project Juniper",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "predicted": {
+                    "subject": "Project Juniper",
+                    "predicate": "project status",
+                    "object": "completed"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": true,
+                "warnings": [],
+                "latency_ms": 0.0735829962650314,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX015",
+                "text": "Riya resides in Ranchi.",
+                "expected": {
+                    "subject": "Riya",
+                    "predicate": "residence",
+                    "object": "Ranchi"
+                },
+                "predicted": {
+                    "subject": "Riya",
+                    "predicate": "residence",
+                    "object": "Ranchi"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.05200000305194408,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX016",
+                "text": "Arun prefers Python as his programming language.",
+                "expected": {
+                    "subject": "Arun",
+                    "predicate": "preferred language",
+                    "object": "Python"
+                },
+                "predicted": {
+                    "subject": "Arun",
+                    "predicate": "preferred language",
+                    "object": "Python"
+                },
+                "success": true,
+                "method": "ai",
+                "reason": "Candidate passed strict bidirectional semantic validation.",
+                "error_type": null,
+                "validation_level": "STRICT",
+                "semantic_confidence": 0.761777937412262,
+                "support_confidence": 0.9957959651947021,
+                "requires_confirmation": true,
+                "warnings": [],
+                "latency_ms": 1637.9482920019655,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX017",
+                "text": "Server Kilo uses Python 3.12.",
+                "expected": {
+                    "subject": "Server Kilo",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "predicted": {
+                    "subject": "Server Kilo",
+                    "predicate": "python version",
+                    "object": "3.12"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.0863330060383305,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX018",
+                "text": "The RAM capacity of Server Lotus is 128 GB.",
+                "expected": {
+                    "subject": "Server Lotus",
+                    "predicate": "ram capacity",
+                    "object": "128 GB"
+                },
+                "predicted": {
+                    "subject": "Server Lotus",
+                    "predicate": "ram capacity",
+                    "object": "128 GB"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.07279199780896306,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX019",
+                "text": "Project Maple is pending.",
+                "expected": {
+                    "subject": "Project Maple",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "predicted": {
+                    "subject": "Project Maple",
+                    "predicate": "project status",
+                    "object": "pending"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.05716700979974121,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            },
+            {
+                "id": "EX020",
+                "text": "Server Nova runs Windows.",
+                "expected": {
+                    "subject": "Server Nova",
+                    "predicate": "operating system",
+                    "object": "Windows"
+                },
+                "predicted": {
+                    "subject": "Server Nova",
+                    "predicate": "operating system",
+                    "object": "Windows"
+                },
+                "success": true,
+                "method": "deterministic",
+                "reason": "Fact extracted using supported deterministic rules.",
+                "error_type": null,
+                "validation_level": "RULE_BASED",
+                "semantic_confidence": null,
+                "support_confidence": null,
+                "requires_confirmation": false,
+                "warnings": [],
+                "latency_ms": 0.04970798909198493,
+                "subject_correct": true,
+                "predicate_correct": true,
+                "object_correct": true,
+                "exact_match": true,
+                "field_accuracy": 1.0
+            }
+        ]
+    },
+    "comparison": {
+        "improved_cases": [
+            "EX011",
+            "EX012",
+            "EX016"
+        ],
+        "regressed_cases": [],
+        "both_correct": [
+            "EX001",
+            "EX002",
+            "EX003",
+            "EX004",
+            "EX005",
+            "EX006",
+            "EX007",
+            "EX008",
+            "EX009",
+            "EX010",
+            "EX013",
+            "EX014",
+            "EX015",
+            "EX017",
+            "EX018",
+            "EX019",
+            "EX020"
+        ],
+        "both_incorrect": [],
+        "improved_count": 3,
+        "regressed_count": 0,
+        "both_correct_count": 17,
+        "both_incorrect_count": 0,
+        "accuracy_improvement_percentage_points": 15.000000000000002
+    }
+}

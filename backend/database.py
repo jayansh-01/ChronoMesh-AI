@@ -1,29 +1,55 @@
 
 import sqlite3
+
 from pathlib import Path
 from datetime import date
 
-# Define database location
+
+# =========================================================
+# DATABASE CONFIGURATION
+# =========================================================
+
 BASE_DIR = Path(__file__).resolve().parent.parent
+
 DB_PATH = BASE_DIR / "chronomesh.db"
 
+DATABASE_TIMEOUT = 30.0
+
+
+# =========================================================
+# DATABASE CONNECTION
+# =========================================================
 
 def get_connection():
     """Create a connection to the SQLite database."""
 
-    conn = sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect(
+        DB_PATH,
+        timeout=DATABASE_TIMEOUT
+    )
+
     conn.row_factory = sqlite3.Row
+
     conn.execute("PRAGMA foreign_keys = ON")
+
+    conn.execute("PRAGMA busy_timeout = 30000")
 
     return conn
 
 
+# =========================================================
+# DATABASE INITIALIZATION
+# =========================================================
+
 def initialize_database():
-    """Create the memory table if it does not exist."""
+    """Initialize the persistent memory database."""
 
     conn = get_connection()
 
     try:
+
+        conn.execute("BEGIN IMMEDIATE")
+
         conn.execute("""
             CREATE TABLE IF NOT EXISTS memories (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -61,8 +87,10 @@ def initialize_database():
                 action TEXT NOT NULL,
                 reason TEXT NOT NULL,
                 created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+
                 FOREIGN KEY(old_memory_id)
                     REFERENCES memories(id),
+
                 FOREIGN KEY(new_memory_id)
                     REFERENCES memories(id)
             )
@@ -70,14 +98,24 @@ def initialize_database():
 
         conn.commit()
 
-        print("ChronoMesh database initialized successfully.")
+        print(
+            "ChronoMesh database initialized successfully."
+        )
+
+    except Exception:
+
+        conn.rollback()
+
+        raise
 
     finally:
+
         conn.close()
 
 
-
-# Add memory
+# =========================================================
+# RAW MEMORY INSERTION
+# =========================================================
 
 def add_memory(
     subject,
@@ -91,19 +129,34 @@ def add_memory(
     valid_to=None,
     status="active"
 ):
-    """Store a new memory in the database."""
+    """
+    Store a raw memory record.
+
+    This is a low-level database operation.
+    Application-level memory decisions should use
+    core.memory_engine.process_memory().
+    """
 
     if valid_from is None:
+
         valid_from = date.today().isoformat()
 
     conn = get_connection()
 
     try:
+
         cursor = conn.execute("""
             INSERT INTO memories (
-                subject, predicate, object,
-                content, source, confidence,
-                context, valid_from, valid_to, status
+                subject,
+                predicate,
+                object,
+                content,
+                source,
+                confidence,
+                context,
+                valid_from,
+                valid_to,
+                status
             )
             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (
@@ -119,14 +172,26 @@ def add_memory(
             status
         ))
 
+        memory_id = cursor.lastrowid
+
         conn.commit()
 
-        return cursor.lastrowid
+        return memory_id
+
+    except Exception:
+
+        conn.rollback()
+
+        raise
 
     finally:
+
         conn.close()
 
-# Retrieve all memories
+
+# =========================================================
+# RETRIEVE ALL MEMORIES
+# =========================================================
 
 def get_all_memories():
     """Retrieve all memories from the database."""
@@ -134,19 +199,26 @@ def get_all_memories():
     conn = get_connection()
 
     try:
+
         cursor = conn.execute("""
-            SELECT * FROM memories
+            SELECT *
+            FROM memories
             ORDER BY id DESC
         """)
 
-        return [dict(row) for row in cursor.fetchall()]
+        return [
+            dict(row)
+            for row in cursor.fetchall()
+        ]
 
     finally:
+
         conn.close()
 
 
-# Search memory        
-
+# =========================================================
+# SEARCH MEMORIES
+# =========================================================
 
 def search_memories(subject, predicate=None):
     """Search memories by subject and optional predicate."""
@@ -154,26 +226,41 @@ def search_memories(subject, predicate=None):
     conn = get_connection()
 
     try:
+
         if predicate is None:
+
             cursor = conn.execute("""
-                SELECT * FROM memories
+                SELECT *
+                FROM memories
                 WHERE subject = ? COLLATE NOCASE
                 ORDER BY id DESC
-            """, (subject,))
+            """, (
+                subject,
+            ))
 
         else:
+
             cursor = conn.execute("""
-                SELECT * FROM memories
+                SELECT *
+                FROM memories
                 WHERE subject = ? COLLATE NOCASE
                 AND predicate = ? COLLATE NOCASE
                 ORDER BY id DESC
-            """, (subject, predicate))
+            """, (
+                subject,
+                predicate
+            ))
 
-        return [dict(row) for row in cursor.fetchall()]
+        return [
+            dict(row)
+            for row in cursor.fetchall()
+        ]
 
     finally:
+
         conn.close()
 
 
 if __name__ == "__main__":
+
     initialize_database()

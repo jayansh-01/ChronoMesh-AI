@@ -1,0 +1,164 @@
+[
+  {
+    "file": "evaluation/figures/01_extraction_accuracy.png",
+    "source": "fact_extraction_results.json"
+  },
+  {
+    "file": "evaluation/figures/01_extraction_accuracy.svg",
+    "source": "fact_extraction_results.json"
+  },
+  {
+    "file": "evaluation/figures/02_extraction_methods.png",
+    "source": "fact_extraction_results.json"
+  },
+  {
+    "file": "evaluation/figures/02_extraction_methods.svg",
+    "source": "fact_extraction_results.json"
+  },
+  {
+    "file": "evaluation/figures/03_nli_confusion.png",
+    "source": "contradiction_results.json"
+  },
+  {
+    "file": "evaluation/figures/03_nli_confusion.svg",
+    "source": "contradiction_results.json"
+  },
+  {
+    "file": "evaluation/figures/04_nli_metrics.png",
+    "source": "contradiction_results.json"
+  },
+  {
+    "file": "evaluation/figures/04_nli_metrics.svg",
+    "source": "contradiction_results.json"
+  },
+  {
+    "file": "evaluation/figures/05_decision_confusion.png",
+    "source": "decision_results.json"
+  },
+  {
+    "file": "evaluation/figures/05_decision_confusion.svg",
+    "source": "decision_results.json"
+  },
+  {
+    "file": "evaluation/figures/06_structural_safeguards.png",
+    "source": "safeguard_results.json"
+  },
+  {
+    "file": "evaluation/figures/06_structural_safeguards.svg",
+    "source": "safeguard_results.json"
+  },
+  {
+    "file": "evaluation/figures/07_baseline_comparison.png",
+    "source": "baseline_comparison_results.json"
+  },
+  {
+    "file": "evaluation/figures/07_baseline_comparison.svg",
+    "source": "baseline_comparison_results.json"
+  },
+  {
+    "file": "evaluation/figures/08_challenge_comparison.png",
+    "source": "challenge_comparison_results.json"
+  },
+  {
+    "file": "evaluation/figures/08_challenge_comparison.svg",
+    "source": "challenge_comparison_results.json"
+  },
+  {
+    "file": "evaluation/figures/09_abstention_improvement.png",
+    "source": [
+      "before_retrieval_improvement/challenge_comparison_results.json",
+      "challenge_comparison_results.json"
+    ]
+  },
+  {
+    "file": "evaluation/figures/09_abstention_improvement.svg",
+    "source": [
+      "before_retrieval_improvement/challenge_comparison_results.json",
+      "challenge_comparison_results.json"
+    ]
+  },
+  {
+    "file": "evaluation/figures/10_temporal_correctness.png",
+    "source": "temporal_retrieval_results.json"
+  },
+  {
+    "file": "evaluation/figures/10_temporal_correctness.svg",
+    "source": "temporal_retrieval_results.json"
+  },
+  {
+    "file": "benchmarks/figures/11_retrieval_scalability.png",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/11_retrieval_scalability.svg",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/12_database_abstention.png",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/12_database_abstention.svg",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/13_embedding_workload.png",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/13_embedding_workload.svg",
+    "source": "retrieval_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/14_temporal_scalability.png",
+    "source": "temporal_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/14_temporal_scalability.svg",
+    "source": "temporal_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/15_dependency_scalability.png",
+    "source": "dependency_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/15_dependency_scalability.svg",
+    "source": "dependency_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/16_model_inference.png",
+    "source": [
+      "model_benchmark_results.json",
+      "ollama_benchmark_results.json"
+    ]
+  },
+  {
+    "file": "benchmarks/figures/16_model_inference.svg",
+    "source": [
+      "model_benchmark_results.json",
+      "ollama_benchmark_results.json"
+    ]
+  },
+  {
+    "file": "benchmarks/figures/17_model_loading.png",
+    "source": [
+      "model_benchmark_results.json",
+      "ollama_benchmark_results.json"
+    ]
+  },
+  {
+    "file": "benchmarks/figures/17_model_loading.svg",
+    "source": [
+      "model_benchmark_results.json",
+      "ollama_benchmark_results.json"
+    ]
+  },
+  {
+    "file": "benchmarks/figures/18_ollama_correctness.png",
+    "source": "ollama_benchmark_results.json"
+  },
+  {
+    "file": "benchmarks/figures/18_ollama_correctness.svg",
+    "source": "ollama_benchmark_results.json"
+  }
+]

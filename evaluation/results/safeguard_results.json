@@ -1,0 +1,238 @@
+{
+    "summary": {
+        "total_cases": 3,
+        "correct_decisions": 3,
+        "decision_accuracy": 1.0,
+        "nli_false_contradictions": 3,
+        "false_contradictions_corrected": 3,
+        "correction_rate": 1.0,
+        "runtime_errors": 0
+    },
+    "results": [
+        {
+            "id": "SAFE-NL011",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas uses Python 3.11.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 1
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Birch",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Birch uses Python 3.12.",
+                "source": "Synthetic safeguard evaluation",
+                "confidence": 0.9,
+                "context": "general",
+                "valid_from": "2026-10-01",
+                "valid_to": null,
+                "status": "active",
+                "is_update": false,
+                "id": 2
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas uses Python 3.11.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9852147698402405,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 31.57937499054242,
+            "error": null,
+            "nli_relationship": "contradiction",
+            "nli_confidence": 0.9852147698402405,
+            "false_contradiction": true,
+            "corrected_by_safeguard": true
+        },
+        {
+            "id": "SAFE-NL013",
+            "existing_memories": [
+                {
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune",
+                    "content": "Mira lives in Pune.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 1
+                }
+            ],
+            "new_memory": {
+                "subject": "Mira",
+                "predicate": "preferred language",
+                "object": "Java",
+                "content": "Mira prefers Java.",
+                "source": "Synthetic safeguard evaluation",
+                "confidence": 0.9,
+                "context": "general",
+                "valid_from": "2026-10-01",
+                "valid_to": null,
+                "status": "active",
+                "is_update": false,
+                "id": 2
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Mira lives in Pune.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.870493471622467,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 31.863958007306792,
+            "error": null,
+            "nli_relationship": "contradiction",
+            "nli_confidence": 0.870493471622467,
+            "false_contradiction": true,
+            "corrected_by_safeguard": true
+        },
+        {
+            "id": "SAFE-NL014",
+            "existing_memories": [
+                {
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed",
+                    "content": "Project Aurora is completed.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 1
+                }
+            ],
+            "new_memory": {
+                "subject": "Project Beacon",
+                "predicate": "project status",
+                "object": "pending",
+                "content": "Project Beacon is pending.",
+                "source": "Synthetic safeguard evaluation",
+                "confidence": 0.9,
+                "context": "general",
+                "valid_from": "2026-10-01",
+                "valid_to": null,
+                "status": "active",
+                "is_update": false,
+                "id": 2
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Project Aurora is completed.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9966957569122314,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 31.43337499932386,
+            "error": null,
+            "nli_relationship": "contradiction",
+            "nli_confidence": 0.9966957569122314,
+            "false_contradiction": true,
+            "corrected_by_safeguard": true
+        }
+    ]
+}

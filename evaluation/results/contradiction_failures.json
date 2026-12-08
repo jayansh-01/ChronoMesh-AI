@@ -1,0 +1,53 @@
+{
+    "total_failures": 3,
+    "failures": [
+        {
+            "id": "NL011",
+            "existing": "Server Atlas uses Python 3.11.",
+            "incoming": "Server Birch uses Python 3.12.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.9852147698402405,
+            "probabilities": {
+                "contradiction": 0.9852147698402405,
+                "entailment": 0.0021494198590517044,
+                "neutral": 0.012635902501642704
+            },
+            "correct": false,
+            "latency_ms": 23.098874997231178,
+            "error": null
+        },
+        {
+            "id": "NL013",
+            "existing": "Mira lives in Pune.",
+            "incoming": "Mira prefers Java.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.870493471622467,
+            "probabilities": {
+                "contradiction": 0.870493471622467,
+                "entailment": 0.0017725923098623753,
+                "neutral": 0.12773387134075165
+            },
+            "correct": false,
+            "latency_ms": 250.63958400278352,
+            "error": null
+        },
+        {
+            "id": "NL014",
+            "existing": "Project Aurora is completed.",
+            "incoming": "Project Beacon is pending.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.9966957569122314,
+            "probabilities": {
+                "contradiction": 0.9966957569122314,
+                "entailment": 3.898997965734452e-05,
+                "neutral": 0.0032653335947543383
+            },
+            "correct": false,
+            "latency_ms": 24.083583004539832,
+            "error": null
+        }
+    ]
+}

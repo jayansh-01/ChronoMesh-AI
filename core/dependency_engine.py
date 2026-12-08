@@ -5,12 +5,23 @@ import networkx as nx
 from backend import database
 
 
+# Maximum time to wait for another database writer.
+DATABASE_TIMEOUT = 30.0
+
+
 def get_connection():
     """Connect to the existing ChronoMesh database."""
 
-    conn = sqlite3.connect(database.DB_PATH)
+    conn = sqlite3.connect(
+        database.DB_PATH,
+        timeout=DATABASE_TIMEOUT
+    )
+
     conn.row_factory = sqlite3.Row
+
     conn.execute("PRAGMA foreign_keys = ON")
+
+    conn.execute("PRAGMA busy_timeout = 30000")
 
     return conn
 
@@ -49,7 +60,14 @@ def initialize_dependencies():
 
         conn.commit()
 
+    except Exception:
+
+        conn.rollback()
+
+        raise
+
     finally:
+
         conn.close()
 
 
@@ -71,7 +89,43 @@ def get_dependencies():
         return [dict(row) for row in rows]
 
     finally:
+
         conn.close()
+
+
+def build_dependency_graph_from_connection(conn):
+    """Build a graph using an existing database connection."""
+
+    graph = nx.DiGraph()
+
+    table = conn.execute("""
+        SELECT name
+        FROM sqlite_master
+        WHERE type = 'table'
+        AND name = 'memory_dependencies'
+    """).fetchone()
+
+    if table is None:
+
+        return graph
+
+    rows = conn.execute("""
+        SELECT dependent_memory_id,
+               required_memory_id,
+               reason
+        FROM memory_dependencies
+        ORDER BY id
+    """).fetchall()
+
+    for row in rows:
+
+        graph.add_edge(
+            row["dependent_memory_id"],
+            row["required_memory_id"],
+            reason=row["reason"]
+        )
+
+    return graph
 
 
 def build_dependency_graph():
@@ -95,37 +149,59 @@ def add_dependency(
     required_memory_id,
     reason
 ):
-    """Register a dependency between two memories."""
+    """Register a dependency using an atomic transaction."""
 
     if dependent_memory_id == required_memory_id:
+
         raise ValueError(
             "A memory cannot depend on itself."
         )
 
     if not isinstance(reason, str) or not reason.strip():
+
         raise ValueError(
             "Dependency reason is required."
         )
 
-    graph = build_dependency_graph()
-
-    # Prevent circular dependencies.
-    if (
-        required_memory_id in graph
-        and dependent_memory_id in graph
-        and nx.has_path(
-            graph,
-            required_memory_id,
-            dependent_memory_id
-        )
-    ):
-        raise ValueError(
-            "Circular dependency detected."
-        )
+    initialize_dependencies()
 
     conn = get_connection()
 
     try:
+
+        # Acquire a write reservation before reading
+        # existing dependency relationships.
+        #
+        # Other writers must wait until this
+        # transaction commits or rolls back.
+
+        conn.execute("BEGIN IMMEDIATE")
+
+        # Read and validate the graph inside the
+        # same transaction used for insertion.
+
+        graph = build_dependency_graph_from_connection(
+            conn
+        )
+
+        # Prevent circular dependencies.
+
+        if (
+            required_memory_id in graph
+            and dependent_memory_id in graph
+            and nx.has_path(
+                graph,
+                required_memory_id,
+                dependent_memory_id
+            )
+        ):
+
+            raise ValueError(
+                "Circular dependency detected."
+            )
+
+        # SQLite also enforces foreign keys,
+        # uniqueness and self-dependency constraints.
 
         cursor = conn.execute("""
             INSERT INTO memory_dependencies (
@@ -140,19 +216,29 @@ def add_dependency(
             reason.strip()
         ))
 
+        dependency_id = cursor.lastrowid
+
         conn.commit()
 
-        return cursor.lastrowid
+        return dependency_id
 
     except sqlite3.IntegrityError as error:
+
+        conn.rollback()
 
         raise ValueError(
             "Invalid or duplicate dependency."
         ) from error
 
-    finally:
-        conn.close()
+    except Exception:
 
+        conn.rollback()
+
+        raise
+
+    finally:
+
+        conn.close()
 
 
 def analyze_impact(memory_id, conn=None):
@@ -164,30 +250,9 @@ def analyze_impact(memory_id, conn=None):
 
     else:
 
-        graph = nx.DiGraph()
-
-        table = conn.execute("""
-            SELECT name FROM sqlite_master
-            WHERE type = 'table'
-            AND name = 'memory_dependencies'
-        """).fetchone()
-
-        if table is not None:
-
-            rows = conn.execute("""
-                SELECT dependent_memory_id,
-                       required_memory_id,
-                       reason
-                FROM memory_dependencies
-            """).fetchall()
-
-            for row in rows:
-
-                graph.add_edge(
-                    row["dependent_memory_id"],
-                    row["required_memory_id"],
-                    reason=row["reason"]
-                )
+        graph = build_dependency_graph_from_connection(
+            conn
+        )
 
     if memory_id not in graph:
 
@@ -199,7 +264,9 @@ def analyze_impact(memory_id, conn=None):
             "review_required": False
         }
 
-    direct = set(graph.predecessors(memory_id))
+    direct = set(
+        graph.predecessors(memory_id)
+    )
 
     all_affected = nx.ancestors(
         graph,
@@ -217,18 +284,24 @@ def analyze_impact(memory_id, conn=None):
     }
 
 
-
 if __name__ == "__main__":
 
     database.initialize_database()
+
     initialize_dependencies()
 
     print("\n===== DEPENDENCY ENGINE =====")
-    print("Dependency storage initialized successfully.")
+
+    print(
+        "Dependency storage initialized successfully."
+    )
 
     dependencies = get_dependencies()
 
-    print("Total dependencies:", len(dependencies))
+    print(
+        "Total dependencies:",
+        len(dependencies)
+    )
 
     for dependency in dependencies:
 

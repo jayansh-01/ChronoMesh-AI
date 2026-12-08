@@ -1,0 +1,191 @@
+{
+  "scenario": "Project Orion Infrastructure Management",
+  "target_memory": {
+    "id": 1,
+    "subject": "Server Atlas",
+    "predicate": "python version",
+    "object": "3.12",
+    "content": "Server Atlas uses Python 3.12.",
+    "source": "Verified deployment report",
+    "confidence": 0.94,
+    "context": "production",
+    "valid_from": "2026-09-01",
+    "valid_to": "2026-11-01",
+    "status": "historical",
+    "created_at": "2026-12-06 19:26:28"
+  },
+  "application_engine_result": {
+    "changed_memory_id": 1,
+    "direct_dependents": [
+      11,
+      12
+    ],
+    "indirect_dependents": [
+      13,
+      14,
+      15
+    ],
+    "total_affected": 5,
+    "review_required": true
+  },
+  "engine_latency_ms": 0.313,
+  "direct_count": 2,
+  "indirect_count": 3,
+  "total_affected": 5,
+  "direct_dependents": [
+    {
+      "id": 11,
+      "subject": "Application Backend",
+      "predicate": "status",
+      "object": "operational",
+      "content": "Application Backend is operational.",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "context": "production",
+      "valid_from": "2026-09-10",
+      "valid_to": null,
+      "status": "active",
+      "created_at": "2026-12-06 19:26:28"
+    },
+    {
+      "id": 12,
+      "subject": "Analytics Pipeline",
+      "predicate": "status",
+      "object": "operational",
+      "content": "Analytics Pipeline is operational.",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "context": "production",
+      "valid_from": "2026-09-10",
+      "valid_to": null,
+      "status": "active",
+      "created_at": "2026-12-06 19:26:28"
+    }
+  ],
+  "indirect_dependents": [
+    {
+      "id": 13,
+      "subject": "Reporting Service",
+      "predicate": "status",
+      "object": "operational",
+      "content": "Reporting Service is operational.",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "context": "production",
+      "valid_from": "2026-09-15",
+      "valid_to": null,
+      "status": "active",
+      "created_at": "2026-12-06 19:26:28"
+    },
+    {
+      "id": 14,
+      "subject": "Dashboard Service",
+      "predicate": "status",
+      "object": "operational",
+      "content": "Dashboard Service is operational.",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "context": "production",
+      "valid_from": "2026-09-15",
+      "valid_to": null,
+      "status": "active",
+      "created_at": "2026-12-06 19:26:28"
+    },
+    {
+      "id": 15,
+      "subject": "Documentation Service",
+      "predicate": "status",
+      "object": "operational",
+      "content": "Documentation Service is operational.",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "context": "production",
+      "valid_from": "2026-09-15",
+      "valid_to": null,
+      "status": "active",
+      "created_at": "2026-12-06 19:26:28"
+    }
+  ],
+  "propagation_paths": [
+    {
+      "memory_ids": [
+        11,
+        1
+      ],
+      "subjects": [
+        "Application Backend",
+        "Server Atlas"
+      ],
+      "depth": 1
+    },
+    {
+      "memory_ids": [
+        12,
+        1
+      ],
+      "subjects": [
+        "Analytics Pipeline",
+        "Server Atlas"
+      ],
+      "depth": 1
+    },
+    {
+      "memory_ids": [
+        13,
+        11,
+        1
+      ],
+      "subjects": [
+        "Reporting Service",
+        "Application Backend",
+        "Server Atlas"
+      ],
+      "depth": 2
+    },
+    {
+      "memory_ids": [
+        14,
+        12,
+        1
+      ],
+      "subjects": [
+        "Dashboard Service",
+        "Analytics Pipeline",
+        "Server Atlas"
+      ],
+      "depth": 2
+    },
+    {
+      "memory_ids": [
+        15,
+        13,
+        11,
+        1
+      ],
+      "subjects": [
+        "Documentation Service",
+        "Reporting Service",
+        "Application Backend",
+        "Server Atlas"
+      ],
+      "depth": 3
+    }
+  ],
+  "graph_checks": {
+    "Dependency count": true,
+    "Graph is acyclic": true,
+    "Direct dependent count": true,
+    "Indirect dependent count": true,
+    "Total affected count": true,
+    "Exact direct dependents": true,
+    "Exact indirect dependents": true,
+    "No duplicate impact records": true,
+    "Target excluded from impact": true,
+    "All propagation paths valid": true,
+    "Database integrity": true,
+    "Foreign key consistency": true
+  },
+  "total_checks": 12,
+  "passed_checks": 12,
+  "failed_checks": 0
+}

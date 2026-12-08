@@ -1,0 +1,336 @@
+{
+  "name": "ChronoMesh AI Enterprise Demonstration",
+  "scenario": "Project Orion Infrastructure Management",
+  "description": "Synthetic enterprise knowledge demonstrating intelligent memory lifecycle management.",
+  "reference_date": "2026-12-06",
+  "initial_memories": [
+    {
+      "key": "atlas_python",
+      "content": "Server Atlas uses Python 3.12.",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.12",
+      "context": "production",
+      "source": "Verified deployment report",
+      "confidence": 0.9,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "atlas_ram",
+      "content": "Server Atlas has 32 GB RAM.",
+      "subject": "Server Atlas",
+      "predicate": "ram capacity",
+      "object": "32 GB",
+      "context": "production",
+      "source": "Infrastructure inventory",
+      "confidence": 0.95,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "atlas_os",
+      "content": "Server Atlas uses Ubuntu.",
+      "subject": "Server Atlas",
+      "predicate": "operating system",
+      "object": "Ubuntu",
+      "context": "production",
+      "source": "System configuration report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "birch_python",
+      "content": "Server Birch uses Python 3.11.",
+      "subject": "Server Birch",
+      "predicate": "python version",
+      "object": "3.11",
+      "context": "production",
+      "source": "Database team report",
+      "confidence": 0.92,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "birch_ram",
+      "content": "Server Birch has 64 GB RAM.",
+      "subject": "Server Birch",
+      "predicate": "ram capacity",
+      "object": "64 GB",
+      "context": "production",
+      "source": "Infrastructure inventory",
+      "confidence": 0.96,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "birch_database",
+      "content": "Server Birch uses PostgreSQL 16.",
+      "subject": "Server Birch",
+      "predicate": "database version",
+      "object": "PostgreSQL 16",
+      "context": "production",
+      "source": "Database configuration report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "cedar_python",
+      "content": "Server Cedar uses Python 3.12.",
+      "subject": "Server Cedar",
+      "predicate": "python version",
+      "object": "3.12",
+      "context": "production",
+      "source": "Analytics team report",
+      "confidence": 0.9,
+      "valid_from": "2026-09-05"
+    },
+    {
+      "key": "cedar_ram",
+      "content": "Server Cedar has 16 GB RAM.",
+      "subject": "Server Cedar",
+      "predicate": "ram capacity",
+      "object": "16 GB",
+      "context": "production",
+      "source": "Infrastructure inventory",
+      "confidence": 0.94,
+      "valid_from": "2026-09-05"
+    },
+    {
+      "key": "atlas_testing_python",
+      "content": "Server Atlas uses Python 3.14.",
+      "subject": "Server Atlas",
+      "predicate": "python version",
+      "object": "3.14",
+      "context": "testing",
+      "source": "Testing environment report",
+      "confidence": 0.93,
+      "valid_from": "2026-10-01"
+    },
+    {
+      "key": "orion_status",
+      "content": "Project Orion is in progress.",
+      "subject": "Project Orion",
+      "predicate": "status",
+      "object": "in progress",
+      "context": "general",
+      "source": "Project manager report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-01"
+    },
+    {
+      "key": "backend_service",
+      "content": "Application Backend is operational.",
+      "subject": "Application Backend",
+      "predicate": "status",
+      "object": "operational",
+      "context": "production",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-10"
+    },
+    {
+      "key": "analytics_pipeline",
+      "content": "Analytics Pipeline is operational.",
+      "subject": "Analytics Pipeline",
+      "predicate": "status",
+      "object": "operational",
+      "context": "production",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-10"
+    },
+    {
+      "key": "reporting_service",
+      "content": "Reporting Service is operational.",
+      "subject": "Reporting Service",
+      "predicate": "status",
+      "object": "operational",
+      "context": "production",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-15"
+    },
+    {
+      "key": "dashboard_service",
+      "content": "Dashboard Service is operational.",
+      "subject": "Dashboard Service",
+      "predicate": "status",
+      "object": "operational",
+      "context": "production",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-15"
+    },
+    {
+      "key": "documentation_service",
+      "content": "Documentation Service is operational.",
+      "subject": "Documentation Service",
+      "predicate": "status",
+      "object": "operational",
+      "context": "production",
+      "source": "Service monitoring report",
+      "confidence": 0.95,
+      "valid_from": "2026-09-15"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependent": "backend_service",
+      "required": "atlas_python",
+      "reason": "Application Backend requires the Python runtime on Server Atlas."
+    },
+    {
+      "dependent": "analytics_pipeline",
+      "required": "atlas_python",
+      "reason": "Analytics Pipeline depends on the Python environment."
+    },
+    {
+      "dependent": "reporting_service",
+      "required": "backend_service",
+      "reason": "Reporting Service consumes Application Backend APIs."
+    },
+    {
+      "dependent": "dashboard_service",
+      "required": "analytics_pipeline",
+      "reason": "Dashboard Service consumes Analytics Pipeline results."
+    },
+    {
+      "dependent": "documentation_service",
+      "required": "reporting_service",
+      "reason": "Documentation Service uses Reporting Service outputs."
+    }
+  ],
+  "live_demo_operations": [
+    {
+      "step": 1,
+      "feature": "CREATE",
+      "content": "Server Delta has 32 GB RAM.",
+      "context": "production",
+      "source": "Verified infrastructure inventory",
+      "confidence": 0.95,
+      "valid_from": "2026-12-01",
+      "explicit_update": false,
+      "expected_action": "CREATE"
+    },
+    {
+      "step": 2,
+      "feature": "MODIFY",
+      "content": "Server Atlas uses Python 3.12.",
+      "context": "production",
+      "source": "Independent deployment verification",
+      "confidence": 0.94,
+      "valid_from": "2026-10-01",
+      "explicit_update": false,
+      "expected_action": "MODIFY"
+    },
+    {
+      "step": 3,
+      "feature": "REPLACE",
+      "content": "Server Atlas migrated to Python 3.13.",
+      "context": "production",
+      "source": "Verified software migration report",
+      "confidence": 0.98,
+      "valid_from": "2026-11-01",
+      "explicit_update": true,
+      "expected_action": "REPLACE"
+    },
+    {
+      "step": 4,
+      "feature": "Context separation",
+      "content": "Server Atlas uses Python 3.14.",
+      "context": "development",
+      "source": "Development team report",
+      "confidence": 0.93,
+      "valid_from": "2026-11-05",
+      "explicit_update": false,
+      "expected_action": "CREATE"
+    },
+    {
+      "step": 5,
+      "feature": "REJECT",
+      "content": "Server Atlas uses Python 3.10.",
+      "context": "production",
+      "source": "Unverified employee claim",
+      "confidence": 0.35,
+      "valid_from": "2026-12-01",
+      "explicit_update": false,
+      "expected_action": "REJECT"
+    },
+    {
+      "step": 6,
+      "feature": "AI-assisted extraction",
+      "content": "Python 3.13 is installed on Server Grove.",
+      "context": "production",
+      "source": "New server deployment report",
+      "confidence": 0.95,
+      "valid_from": "2026-12-01",
+      "explicit_update": false,
+      "expected_extraction": {
+        "subject": "Server Grove",
+        "predicate": "python version",
+        "object": "3.13"
+      }
+    },
+    {
+      "step": 7,
+      "feature": "COEXIST",
+      "content": "Server Atlas used Python 3.11.",
+      "context": "production",
+      "source": "Archived deployment report",
+      "confidence": 0.9,
+      "valid_from": "2026-08-01",
+      "explicit_update": false,
+      "expected_action": "COEXIST"
+    }
+  ],
+  "search_queries": [
+    {
+      "query": "Which Python version does Server Atlas use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected_object": "3.13"
+    },
+    {
+      "query": "Which Python version did Server Atlas use?",
+      "context": "production",
+      "target_date": "2026-10-15",
+      "expected_object": "3.12"
+    },
+    {
+      "query": "Which Python version does Server Atlas use?",
+      "context": "testing",
+      "target_date": "2026-12-06",
+      "expected_object": "3.14"
+    },
+    {
+      "query": "How much memory does Server Birch have?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected_object": "64 GB"
+    },
+    {
+      "query": "What database does Server Birch use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected_object": "PostgreSQL 16"
+    },
+    {
+      "query": "Which Python version does Server Neptune use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected_result": "empty"
+    }
+  ],
+  "expected_dependency_impact": {
+    "changed_memory": "atlas_python",
+    "direct_dependents": [
+      "backend_service",
+      "analytics_pipeline"
+    ],
+    "indirect_dependents": [
+      "reporting_service",
+      "dashboard_service",
+      "documentation_service"
+    ],
+    "direct_count": 2,
+    "indirect_count": 3,
+    "total_count": 5
+  }
+}

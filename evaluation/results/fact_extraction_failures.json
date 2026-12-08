@@ -1,0 +1,68 @@
+{
+    "baseline_failures": [
+        {
+            "id": "EX011",
+            "text": "Python 3.13 is installed on Server Grove.",
+            "expected": {
+                "subject": "Server Grove",
+                "predicate": "python version",
+                "object": "3.13"
+            },
+            "predicted": {},
+            "success": false,
+            "method": "rule_based",
+            "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+            "error_type": "rejected",
+            "requires_confirmation": false,
+            "latency_ms": 0.04820800677407533,
+            "subject_correct": false,
+            "predicate_correct": false,
+            "object_correct": false,
+            "exact_match": false,
+            "field_accuracy": 0.0
+        },
+        {
+            "id": "EX012",
+            "text": "The operating system on Server Hazel is Debian.",
+            "expected": {
+                "subject": "Server Hazel",
+                "predicate": "operating system",
+                "object": "Debian"
+            },
+            "predicted": {},
+            "success": false,
+            "method": "rule_based",
+            "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+            "error_type": "rejected",
+            "requires_confirmation": false,
+            "latency_ms": 0.04416600859258324,
+            "subject_correct": false,
+            "predicate_correct": false,
+            "object_correct": false,
+            "exact_match": false,
+            "field_accuracy": 0.0
+        },
+        {
+            "id": "EX016",
+            "text": "Arun prefers Python as his programming language.",
+            "expected": {
+                "subject": "Arun",
+                "predicate": "preferred language",
+                "object": "Python"
+            },
+            "predicted": {},
+            "success": false,
+            "method": "rule_based",
+            "reason": "Unsupported sentence format. Please provide a clearer factual statement.",
+            "error_type": "rejected",
+            "requires_confirmation": false,
+            "latency_ms": 0.04179199459031224,
+            "subject_correct": false,
+            "predicate_correct": false,
+            "object_correct": false,
+            "exact_match": false,
+            "field_accuracy": 0.0
+        }
+    ],
+    "hybrid_failures": []
+}

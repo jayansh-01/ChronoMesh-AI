@@ -1,0 +1,170 @@
+{
+  "total_checks": 14,
+  "passed_checks": 14,
+  "failed_checks": 0,
+  "checks": {
+    "Original evidence preserved": true,
+    "Supporting evidence preserved": true,
+    "Supporting confidence reinforced": true,
+    "Replacement evidence recorded": true,
+    "Conflicting evidence preserved": true,
+    "CREATE event recorded": true,
+    "MODIFY event recorded": true,
+    "REPLACE event recorded": true,
+    "REJECT event recorded": true,
+    "COEXIST event recorded": true,
+    "Conflict API returns disputed claim": true,
+    "Conflicting knowledge excluded": true,
+    "Database integrity": true,
+    "Foreign key consistency": true
+  },
+  "historical_memory": {
+    "id": 1,
+    "subject": "Server Atlas",
+    "predicate": "python version",
+    "object": "3.12",
+    "content": "Server Atlas uses Python 3.12.",
+    "source": "Verified deployment report",
+    "confidence": 0.94,
+    "context": "production",
+    "valid_from": "2026-09-01",
+    "valid_to": "2026-11-01",
+    "status": "historical",
+    "created_at": "2026-12-06 19:26:28"
+  },
+  "current_memory": {
+    "id": 17,
+    "subject": "Server Atlas",
+    "predicate": "python version",
+    "object": "3.13",
+    "content": "Server Atlas migrated to Python 3.13.",
+    "source": "Verified software migration report",
+    "confidence": 0.98,
+    "context": "production",
+    "valid_from": "2026-11-01",
+    "valid_to": null,
+    "status": "active",
+    "created_at": "2026-12-06 20:58:17"
+  },
+  "conflicting_memory": {
+    "id": 19,
+    "subject": "Server Atlas",
+    "predicate": "python version",
+    "object": "3.10",
+    "content": "Server Atlas uses Python 3.10.",
+    "source": "Unverified employee claim",
+    "confidence": 0.35,
+    "context": "production",
+    "valid_from": "2026-12-01",
+    "valid_to": null,
+    "status": "conflicting",
+    "created_at": "2026-12-06 20:58:17"
+  },
+  "historical_evidence": [
+    {
+      "id": 1,
+      "memory_id": 1,
+      "source": "Verified deployment report",
+      "evidence": "Server Atlas uses Python 3.12.",
+      "confidence": 0.9,
+      "evidence_type": "original",
+      "valid_from": "2026-09-01",
+      "created_at": "2026-12-06 19:26:28"
+    },
+    {
+      "id": 17,
+      "memory_id": 1,
+      "source": "Independent deployment verification",
+      "evidence": "Server Atlas uses Python 3.12.",
+      "confidence": 0.94,
+      "evidence_type": "supporting",
+      "valid_from": "2026-10-01",
+      "created_at": "2026-12-06 20:58:16"
+    }
+  ],
+  "current_evidence": [
+    {
+      "id": 18,
+      "memory_id": 17,
+      "source": "Verified software migration report",
+      "evidence": "Server Atlas migrated to Python 3.13.",
+      "confidence": 0.98,
+      "evidence_type": "replacement",
+      "valid_from": "2026-11-01",
+      "created_at": "2026-12-06 20:58:17"
+    }
+  ],
+  "conflicting_evidence": [
+    {
+      "id": 20,
+      "memory_id": 19,
+      "source": "Unverified employee claim",
+      "evidence": "Server Atlas uses Python 3.10.",
+      "confidence": 0.35,
+      "evidence_type": "conflicting",
+      "valid_from": "2026-12-01",
+      "created_at": "2026-12-06 20:58:17"
+    }
+  ],
+  "decision_events": [
+    {
+      "id": 21,
+      "old_memory_id": 17,
+      "new_memory_id": 20,
+      "action": "COEXIST",
+      "reason": "Older information should be preserved as historical evidence.",
+      "created_at": "2026-12-06 20:58:17"
+    },
+    {
+      "id": 20,
+      "old_memory_id": 17,
+      "new_memory_id": 19,
+      "action": "REJECT",
+      "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+      "created_at": "2026-12-06 20:58:17"
+    },
+    {
+      "id": 19,
+      "old_memory_id": null,
+      "new_memory_id": 18,
+      "action": "CREATE",
+      "reason": "No relevant active memories found.",
+      "created_at": "2026-12-06 20:58:17"
+    },
+    {
+      "id": 18,
+      "old_memory_id": 1,
+      "new_memory_id": 17,
+      "action": "REPLACE",
+      "reason": "A newer, trusted update supersedes the existing memory.",
+      "created_at": "2026-12-06 20:58:17"
+    },
+    {
+      "id": 17,
+      "old_memory_id": 1,
+      "new_memory_id": 1,
+      "action": "MODIFY",
+      "reason": "Information supports an existing fact. Source: Independent deployment verification. Evidence: Server Atlas uses Python 3.12.",
+      "created_at": "2026-12-06 20:58:16"
+    },
+    {
+      "id": 9,
+      "old_memory_id": null,
+      "new_memory_id": 9,
+      "action": "CREATE",
+      "reason": "No relevant active memories found.",
+      "created_at": "2026-12-06 19:26:28"
+    },
+    {
+      "id": 1,
+      "old_memory_id": null,
+      "new_memory_id": 1,
+      "action": "CREATE",
+      "reason": "No relevant active memories found.",
+      "created_at": "2026-12-06 19:26:28"
+    }
+  ],
+  "accepted_values": [
+    "3.13"
+  ]
+}

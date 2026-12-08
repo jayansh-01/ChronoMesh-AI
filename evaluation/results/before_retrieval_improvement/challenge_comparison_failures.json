@@ -1,0 +1,2161 @@
+{
+    "keyword": [
+        {
+            "id": "CH005",
+            "method": "keyword",
+            "query": "How much memory is available on Server Atlas?",
+            "expected_memory_ids": [
+                "C05"
+            ],
+            "retrieved_memory_ids": [
+                "C07",
+                "C01",
+                "C03",
+                "C04",
+                "C05"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C07",
+                    "content": "Server Atlas runs Ubuntu.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.85,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.2
+                },
+                {
+                    "dataset_id": "C01",
+                    "content": "Server Atlas runs Python 3.11.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.16666666666666666
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.15384615384615385
+                },
+                {
+                    "dataset_id": "C04",
+                    "content": "Server Atlas Testing runs Python 3.10.",
+                    "subject": "Server Atlas Testing",
+                    "confidence": 0.97,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.15384615384615385
+                },
+                {
+                    "dataset_id": "C05",
+                    "content": "Server Atlas has 32 GB of RAM.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.15384615384615385
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.2,
+            "abstention_correct": null,
+            "latency_ms": 0.8040000102482736,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH011",
+            "method": "keyword",
+            "query": "What stage has Project Horizon reached?",
+            "expected_memory_ids": [
+                "C11"
+            ],
+            "retrieved_memory_ids": [
+                "C12",
+                "C11",
+                "C09",
+                "C10",
+                "C20"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C12",
+                    "content": "Project Orien has been cancelled.",
+                    "subject": "Project Orien",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.2222222222222222
+                },
+                {
+                    "dataset_id": "C11",
+                    "content": "Project Horizon is in progress.",
+                    "subject": "Project Horizon",
+                    "confidence": 0.96,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.2222222222222222
+                },
+                {
+                    "dataset_id": "C09",
+                    "content": "Project Orion has successfully finished.",
+                    "subject": "Project Orion",
+                    "confidence": 0.8,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.2222222222222222
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.09090909090909091
+                },
+                {
+                    "dataset_id": "C20",
+                    "content": "Database Mercury has 16 GB of RAM.",
+                    "subject": "Database Mercury",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.08333333333333333
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.5,
+            "abstention_correct": null,
+            "latency_ms": 0.9181670029647648,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH013",
+            "method": "keyword",
+            "query": "Where does Arun Sharma reside?",
+            "expected_memory_ids": [
+                "C13"
+            ],
+            "retrieved_memory_ids": [
+                "C15",
+                "C13",
+                "C16",
+                "C14"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C15",
+                    "content": "Arun Sharma prefers Python.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.2857142857142857
+                },
+                {
+                    "dataset_id": "C13",
+                    "content": "Arun Sharma lives in Pune.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.8,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.25
+                },
+                {
+                    "dataset_id": "C16",
+                    "content": "Arun Kumar prefers Java.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.125
+                },
+                {
+                    "dataset_id": "C14",
+                    "content": "Arun Kumar lives in Mumbai.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.1111111111111111
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.5,
+            "abstention_correct": null,
+            "latency_ms": 0.7030419947113842,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH024",
+            "method": "keyword",
+            "query": "What is the weather forecast for tomorrow?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C11",
+                "C10"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C11",
+                    "content": "Project Horizon is in progress.",
+                    "subject": "Project Horizon",
+                    "confidence": 0.96,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.09090909090909091
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.08333333333333333
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 0.9702079987619072,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unanswerable"
+        },
+        {
+            "id": "CH025",
+            "method": "keyword",
+            "query": "Which Python version does Server Unknown use?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C02",
+                "C01",
+                "C03",
+                "C04",
+                "C08"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C02",
+                    "content": "Server Altas uses Python 3.12.",
+                    "subject": "Server Altas",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.18181818181818182
+                },
+                {
+                    "dataset_id": "C01",
+                    "content": "Server Atlas runs Python 3.11.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.18181818181818182
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.16666666666666666
+                },
+                {
+                    "dataset_id": "C04",
+                    "content": "Server Atlas Testing runs Python 3.10.",
+                    "subject": "Server Atlas Testing",
+                    "confidence": 0.97,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.16666666666666666
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.1
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 0.9074160043383017,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unknown_entity"
+        }
+    ],
+    "semantic": [
+        {
+            "id": "CH025",
+            "method": "semantic",
+            "query": "Which Python version does Server Unknown use?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C01",
+                "C02",
+                "C04",
+                "C03",
+                "C07"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C01",
+                    "content": "Server Atlas runs Python 3.11.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.82,
+                    "similarity": 0.6294277310371399,
+                    "entity_match": null,
+                    "score": 0.6294277310371399
+                },
+                {
+                    "dataset_id": "C02",
+                    "content": "Server Altas uses Python 3.12.",
+                    "subject": "Server Altas",
+                    "confidence": 0.98,
+                    "similarity": 0.6166746616363525,
+                    "entity_match": null,
+                    "score": 0.6166746616363525
+                },
+                {
+                    "dataset_id": "C04",
+                    "content": "Server Atlas Testing runs Python 3.10.",
+                    "subject": "Server Atlas Testing",
+                    "confidence": 0.97,
+                    "similarity": 0.5580110549926758,
+                    "entity_match": null,
+                    "score": 0.5580110549926758
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": 0.49810028076171875,
+                    "entity_match": null,
+                    "score": 0.49810028076171875
+                },
+                {
+                    "dataset_id": "C07",
+                    "content": "Server Atlas runs Ubuntu.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.85,
+                    "similarity": 0.3744521141052246,
+                    "entity_match": null,
+                    "score": 0.3744521141052246
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 218.95275000133552,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unknown_entity"
+        }
+    ],
+    "confidence": [
+        {
+            "id": "CH001",
+            "method": "confidence",
+            "query": "Which Python version does Server Atlas use?",
+            "expected_memory_ids": [
+                "C01"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.6788329919800162,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH002",
+            "method": "confidence",
+            "query": "What Python release is installed on Server Altas?",
+            "expected_memory_ids": [
+                "C02"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.4245000018272549,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH003",
+            "method": "confidence",
+            "query": "Which Python version is running on Server Atlas Backup?",
+            "expected_memory_ids": [
+                "C03"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.2,
+            "abstention_correct": null,
+            "latency_ms": 0.48225000500679016,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH004",
+            "method": "confidence",
+            "query": "What Python interpreter does Server Atlas Testing run?",
+            "expected_memory_ids": [
+                "C04"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.39237500459421426,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH005",
+            "method": "confidence",
+            "query": "How much memory is available on Server Atlas?",
+            "expected_memory_ids": [
+                "C05"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.7074580062180758,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH006",
+            "method": "confidence",
+            "query": "What is the RAM capacity of Server Atlas Backup?",
+            "expected_memory_ids": [
+                "C06"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.25,
+            "abstention_correct": null,
+            "latency_ms": 0.8052499906625599,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH007",
+            "method": "confidence",
+            "query": "Which OS is installed on Server Atlas?",
+            "expected_memory_ids": [
+                "C07"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.6744169950252399,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH008",
+            "method": "confidence",
+            "query": "What operating system powers Server Altas?",
+            "expected_memory_ids": [
+                "C08"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.3333333333333333,
+            "abstention_correct": null,
+            "latency_ms": 0.44249999336898327,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH009",
+            "method": "confidence",
+            "query": "Has Project Orion finished?",
+            "expected_memory_ids": [
+                "C09"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.8320419874507934,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH010",
+            "method": "confidence",
+            "query": "What is the current status of Project Orion Plus?",
+            "expected_memory_ids": [
+                "C10"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.5,
+            "abstention_correct": null,
+            "latency_ms": 0.6595419981749728,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH011",
+            "method": "confidence",
+            "query": "What stage has Project Horizon reached?",
+            "expected_memory_ids": [
+                "C11"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.7650000043213367,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH012",
+            "method": "confidence",
+            "query": "What happened to Project Orien?",
+            "expected_memory_ids": [
+                "C12"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.7546249980805442,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH013",
+            "method": "confidence",
+            "query": "Where does Arun Sharma reside?",
+            "expected_memory_ids": [
+                "C13"
+            ],
+            "retrieved_memory_ids": [
+                "C14",
+                "C16",
+                "C15",
+                "C13"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C14",
+                    "content": "Arun Kumar lives in Mumbai.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C16",
+                    "content": "Arun Kumar prefers Java.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.98
+                },
+                {
+                    "dataset_id": "C15",
+                    "content": "Arun Sharma prefers Python.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.82
+                },
+                {
+                    "dataset_id": "C13",
+                    "content": "Arun Sharma lives in Pune.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.8,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.8
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.25,
+            "abstention_correct": null,
+            "latency_ms": 0.6690000009257346,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH015",
+            "method": "confidence",
+            "query": "Which programming language does Arun Sharma favor?",
+            "expected_memory_ids": [
+                "C15"
+            ],
+            "retrieved_memory_ids": [
+                "C14",
+                "C16",
+                "C15",
+                "C13"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C14",
+                    "content": "Arun Kumar lives in Mumbai.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C16",
+                    "content": "Arun Kumar prefers Java.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.98
+                },
+                {
+                    "dataset_id": "C15",
+                    "content": "Arun Sharma prefers Python.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.82
+                },
+                {
+                    "dataset_id": "C13",
+                    "content": "Arun Sharma lives in Pune.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.8,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.8
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.3333333333333333,
+            "abstention_correct": null,
+            "latency_ms": 0.41200000850949436,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH016",
+            "method": "confidence",
+            "query": "What is Arun Kumar's preferred programming language?",
+            "expected_memory_ids": [
+                "C16"
+            ],
+            "retrieved_memory_ids": [
+                "C14",
+                "C16",
+                "C15",
+                "C13"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C14",
+                    "content": "Arun Kumar lives in Mumbai.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C16",
+                    "content": "Arun Kumar prefers Java.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.98,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.98
+                },
+                {
+                    "dataset_id": "C15",
+                    "content": "Arun Sharma prefers Python.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.82,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.82
+                },
+                {
+                    "dataset_id": "C13",
+                    "content": "Arun Sharma lives in Pune.",
+                    "subject": "Arun Sharma",
+                    "confidence": 0.8,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.8
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.5,
+            "abstention_correct": null,
+            "latency_ms": 0.35845799720846117,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH017",
+            "method": "confidence",
+            "query": "Which database software version powers Database Mercury?",
+            "expected_memory_ids": [
+                "C17"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.45987500925548375,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH019",
+            "method": "confidence",
+            "query": "Which database version is running on Database Neptune?",
+            "expected_memory_ids": [
+                "C19"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.5278750031720847,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH020",
+            "method": "confidence",
+            "query": "How much RAM does Database Mercury have?",
+            "expected_memory_ids": [
+                "C20"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.6081249885028228,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH022",
+            "method": "confidence",
+            "query": "What is the current Python version of Server Atlas?",
+            "expected_memory_ids": [
+                "C01"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 1.3982079981360584,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "invalid_status_exclusion"
+        },
+        {
+            "id": "CH023",
+            "method": "confidence",
+            "query": "Is Project Orion finished?",
+            "expected_memory_ids": [
+                "C09"
+            ],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.7654999935766682,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "category": "invalid_status_exclusion"
+        },
+        {
+            "id": "CH024",
+            "method": "confidence",
+            "query": "What is the weather forecast for tomorrow?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C21",
+                "C18",
+                "C14",
+                "C10",
+                "C08"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C21",
+                    "content": "Server Atlas uses Python 3.13.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C14",
+                    "content": "Arun Kumar lives in Mumbai.",
+                    "subject": "Arun Kumar",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 0.7881659985287115,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unanswerable"
+        },
+        {
+            "id": "CH025",
+            "method": "confidence",
+            "query": "Which Python version does Server Unknown use?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C18",
+                "C10",
+                "C08",
+                "C06",
+                "C03"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C18",
+                    "content": "Database Mercury Replica uses PostgreSQL 17.",
+                    "subject": "Database Mercury Replica",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C10",
+                    "content": "Project Orion Plus is currently pending.",
+                    "subject": "Project Orion Plus",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C08",
+                    "content": "Server Altas runs Fedora.",
+                    "subject": "Server Altas",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C06",
+                    "content": "Server Atlas Backup has 64 GB of RAM.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.99
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 0.7268750050570816,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unknown_entity"
+        }
+    ],
+    "chronomesh": [
+        {
+            "id": "CH025",
+            "method": "chronomesh",
+            "query": "Which Python version does Server Unknown use?",
+            "expected_memory_ids": [],
+            "retrieved_memory_ids": [
+                "C02",
+                "C01",
+                "C04",
+                "C03",
+                "C07"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "C02",
+                    "content": "Server Altas uses Python 3.12.",
+                    "subject": "Server Altas",
+                    "confidence": 0.98,
+                    "similarity": 0.6166746616363525,
+                    "entity_match": 0,
+                    "score": 0.689339729309082
+                },
+                {
+                    "dataset_id": "C01",
+                    "content": "Server Atlas runs Python 3.11.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.82,
+                    "similarity": 0.6294277310371399,
+                    "entity_match": 0,
+                    "score": 0.667542184829712
+                },
+                {
+                    "dataset_id": "C04",
+                    "content": "Server Atlas Testing runs Python 3.10.",
+                    "subject": "Server Atlas Testing",
+                    "confidence": 0.97,
+                    "similarity": 0.5580110549926758,
+                    "entity_match": 0,
+                    "score": 0.6404088439941407
+                },
+                {
+                    "dataset_id": "C03",
+                    "content": "Server Atlas Backup uses Python 3.13.",
+                    "subject": "Server Atlas Backup",
+                    "confidence": 0.99,
+                    "similarity": 0.49810028076171875,
+                    "entity_match": 0,
+                    "score": 0.596480224609375
+                },
+                {
+                    "dataset_id": "C07",
+                    "content": "Server Atlas runs Ubuntu.",
+                    "subject": "Server Atlas",
+                    "confidence": 0.85,
+                    "similarity": 0.3744521141052246,
+                    "entity_match": 0,
+                    "score": 0.4695616912841797
+                }
+            ],
+            "answerable": false,
+            "reciprocal_rank": null,
+            "abstention_correct": false,
+            "latency_ms": 204.54587499261834,
+            "error": null,
+            "hit_at_1": null,
+            "precision_at_1": null,
+            "recall_at_1": null,
+            "hit_at_3": null,
+            "precision_at_3": null,
+            "recall_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "category": "unknown_entity"
+        }
+    ]
+}

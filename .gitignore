@@ -1,28 +1,144 @@
-# Python virtual environment
+
+# ==================================================
+# Python virtual environments
+# ==================================================
+
 .venv/
 venv/
+env/
 
-# Python cache
+
+# ==================================================
+# Python cache and compiled files
+# ==================================================
+
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Environment variables and API keys
+
+# ==================================================
+# Environment variables and credentials
+# ==================================================
+
 .env
 .env.*
 !.env.example
 
-# macOS files
-.DS_Store
+.streamlit/secrets.toml
 
-# VS Code settings
+
+# ==================================================
+# Operating system files
+# ==================================================
+
+.DS_Store
+Thumbs.db
+
+
+# ==================================================
+# IDE and editor settings
+# ==================================================
+
 .vscode/
+.idea/
+
+
+# ==================================================
+# Local SQLite databases
+# ==================================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+*.db-wal
+*.db-shm
+*.db-journal
+
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+
+# ==================================================
+# Testing and coverage
+# ==================================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+
+# ==================================================
+# AI model and package caches
+# ==================================================
+
+.cache/
+.huggingface/
+.ollama/
+
+
+# ==================================================
+# Temporary files
+# ==================================================
+
+*.tmp
+*.log
+*.bak
+
+report_structure.txt
+
+
+# ==================================================
+# Build and packaging
+# ==================================================
+
+build/
+dist/
+*.egg-info/
+
+
+# ==================================================
+# Project artifacts intentionally tracked
+# ==================================================
+
+# datasets/
+# evaluation/results/
+# evaluation/figures/
+# benchmarks/results/
+# benchmarks/figures/
+# docs/
+
+# Temporary submission archives
+*.zip
+
+# Local inspection files
+graph_ui_inspection.txt
+temporal_inspection.txt
+
+# Local environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
 
 # Local databases
 *.db
+*.db-wal
+*.db-shm
+*.sqlite
 *.sqlite3
 
-# Testing cache
-.pytest_cache/
-
-# Model cache
-.cache/
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml

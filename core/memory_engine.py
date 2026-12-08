@@ -2,7 +2,11 @@
 from datetime import date
 
 from backend.database import get_connection
-from core.decision_engine import make_decision
+from core.decision_engine import (
+    make_decision,
+    SINGLE_VALUE_PREDICATES,
+    normalize
+)
 from core.conflict_resolver import resolve_conflicts
 from core.dependency_engine import analyze_impact
 from core.provenance import record_evidence
@@ -229,6 +233,39 @@ def process_memory(
                     memory["valid_from"]
                     for memory in existing_memories
                 )
+
+                # Bound single-valued historical backfills
+                # by the earliest subsequent accepted fact.
+                if normalize(new_memory["predicate"]) in SINGLE_VALUE_PREDICATES:
+
+                    successor = conn.execute(
+                        '''
+                        SELECT MIN(valid_from)
+                        FROM memories
+                        WHERE subject = ? COLLATE NOCASE
+                        AND predicate = ? COLLATE NOCASE
+                        AND context = ? COLLATE NOCASE
+                        AND status IN ('active', 'historical')
+                        AND valid_from > ?
+                        AND (
+                            valid_to IS NULL
+                            OR valid_to > valid_from
+                        )
+                        ''',
+                        (
+                            new_memory["subject"],
+                            new_memory["predicate"],
+                            new_memory["context"],
+                            valid_from
+                        )
+                    ).fetchone()[0]
+
+                    if successor is not None:
+
+                        valid_to = min(
+                            valid_to,
+                            successor
+                        )
 
         evidence_types = {
             "CREATE": "original",

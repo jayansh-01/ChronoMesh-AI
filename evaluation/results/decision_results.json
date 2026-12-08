@@ -1,0 +1,1381 @@
+{
+    "evaluation": "memory_decisions",
+    "dataset_version": "0.1",
+    "summary": {
+        "total_cases": 15,
+        "accuracy": 1.0,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8,
+        "macro_f1": 0.8,
+        "per_class": {
+            "CREATE": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 0,
+                "true_positive": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "MODIFY": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 3,
+                "true_positive": 3,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "REPLACE": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 3,
+                "true_positive": 3,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "REJECT": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 4,
+                "true_positive": 4,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "COEXIST": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 5,
+                "true_positive": 5,
+                "false_positive": 0,
+                "false_negative": 0
+            }
+        },
+        "correct_predictions": 15,
+        "incorrect_predictions": 0,
+        "runtime_errors": 0,
+        "confusion_matrix": {
+            "CREATE": {
+                "CREATE": 0,
+                "MODIFY": 0,
+                "REPLACE": 0,
+                "REJECT": 0,
+                "COEXIST": 0
+            },
+            "MODIFY": {
+                "CREATE": 0,
+                "MODIFY": 3,
+                "REPLACE": 0,
+                "REJECT": 0,
+                "COEXIST": 0
+            },
+            "REPLACE": {
+                "CREATE": 0,
+                "MODIFY": 0,
+                "REPLACE": 3,
+                "REJECT": 0,
+                "COEXIST": 0
+            },
+            "REJECT": {
+                "CREATE": 0,
+                "MODIFY": 0,
+                "REPLACE": 0,
+                "REJECT": 4,
+                "COEXIST": 0
+            },
+            "COEXIST": {
+                "CREATE": 0,
+                "MODIFY": 0,
+                "REPLACE": 0,
+                "REJECT": 0,
+                "COEXIST": 5
+            }
+        },
+        "latency": {
+            "count": 15,
+            "average_ms": 407.8035220639625,
+            "minimum_ms": 20.39187499030959,
+            "maximum_ms": 5794.931541997357,
+            "median_ms": 22.55179100029636,
+            "p95_ms": 5794.931541997357
+        }
+    },
+    "results": [
+        {
+            "id": "DE001",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.11",
+                "content": "Server Atlas — python version: 3.11 (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "MODIFY",
+            "predicted_action": "MODIFY",
+            "correct": true,
+            "reason": "Information supports an existing fact.",
+            "decision_details": {
+                "action": "MODIFY",
+                "reason": "Information supports an existing fact.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "MODIFY",
+                        "reason": "Information supports an existing fact."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [
+                    1
+                ],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "MODIFY",
+                    "reason": "Information supports an existing fact.",
+                    "nli_relationship": "entailment",
+                    "nli_confidence": 0.9312165379524231,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 5794.931541997357,
+            "error": null
+        },
+        {
+            "id": "DE002",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.11",
+                "content": "Server Atlas — python version: 3.11 (production).",
+                "context": "production",
+                "confidence": 0.95,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "MODIFY",
+            "predicted_action": "MODIFY",
+            "correct": true,
+            "reason": "Information supports an existing fact.",
+            "decision_details": {
+                "action": "MODIFY",
+                "reason": "Information supports an existing fact.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "MODIFY",
+                        "reason": "Information supports an existing fact."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [
+                    1
+                ],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "MODIFY",
+                    "reason": "Information supports an existing fact.",
+                    "nli_relationship": "entailment",
+                    "nli_confidence": 0.9312165379524231,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 20.505916996626183,
+            "error": null
+        },
+        {
+            "id": "DE003",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.11",
+                "content": "Server Atlas — python version: 3.11 (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-11-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "MODIFY",
+            "predicted_action": "MODIFY",
+            "correct": true,
+            "reason": "Information supports an existing fact.",
+            "decision_details": {
+                "action": "MODIFY",
+                "reason": "Information supports an existing fact.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "MODIFY",
+                        "reason": "Information supports an existing fact."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [
+                    1
+                ],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "MODIFY",
+                    "reason": "Information supports an existing fact.",
+                    "nli_relationship": "entailment",
+                    "nli_confidence": 0.9312165379524231,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 21.166833001188934,
+            "error": null
+        },
+        {
+            "id": "DE004",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.98,
+                "valid_from": "2026-11-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REPLACE",
+            "predicted_action": "REPLACE",
+            "correct": true,
+            "reason": "A newer, trusted update supersedes the existing memory.",
+            "decision_details": {
+                "action": "REPLACE",
+                "reason": "A newer, trusted update supersedes the existing memory.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REPLACE",
+                        "reason": "A newer, trusted update supersedes the existing memory."
+                    }
+                ],
+                "replacement_ids": [
+                    1
+                ],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REPLACE",
+                    "reason": "A newer, trusted update supersedes the existing memory.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 22.978041000897065,
+            "error": null
+        },
+        {
+            "id": "DE005",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.13",
+                "content": "Server Atlas — python version: 3.13 (production).",
+                "context": "production",
+                "confidence": 0.99,
+                "valid_from": "2026-10-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REPLACE",
+            "predicted_action": "REPLACE",
+            "correct": true,
+            "reason": "A trusted same-day explicit update with higher source confidence supersedes the existing memory.",
+            "decision_details": {
+                "action": "REPLACE",
+                "reason": "A trusted same-day explicit update with higher source confidence supersedes the existing memory.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REPLACE",
+                        "reason": "A trusted same-day explicit update with higher source confidence supersedes the existing memory."
+                    }
+                ],
+                "replacement_ids": [
+                    1
+                ],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REPLACE",
+                    "reason": "A trusted same-day explicit update with higher source confidence supersedes the existing memory.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9888615012168884,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 24.449958000332117,
+            "error": null
+        },
+        {
+            "id": "DE006",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-11-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REPLACE",
+            "predicted_action": "REPLACE",
+            "correct": true,
+            "reason": "A newer, trusted update supersedes the existing memory.",
+            "decision_details": {
+                "action": "REPLACE",
+                "reason": "A newer, trusted update supersedes the existing memory.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REPLACE",
+                        "reason": "A newer, trusted update supersedes the existing memory."
+                    }
+                ],
+                "replacement_ids": [
+                    1
+                ],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REPLACE",
+                    "reason": "A newer, trusted update supersedes the existing memory.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 22.55179100029636,
+            "error": null
+        },
+        {
+            "id": "DE007",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REJECT",
+            "predicted_action": "REJECT",
+            "correct": true,
+            "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+            "decision_details": {
+                "action": "REJECT",
+                "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REJECT",
+                        "reason": "Conflicting information requires additional verification."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [
+                    1
+                ],
+                "coexisting_ids": [],
+                "requires_review": true
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REJECT",
+                    "reason": "Conflicting information requires additional verification.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 23.63658300600946,
+            "error": null
+        },
+        {
+            "id": "DE008",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.3,
+                "valid_from": "2026-11-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REJECT",
+            "predicted_action": "REJECT",
+            "correct": true,
+            "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+            "decision_details": {
+                "action": "REJECT",
+                "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REJECT",
+                        "reason": "Conflicting information requires additional verification."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [
+                    1
+                ],
+                "coexisting_ids": [],
+                "requires_review": true
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REJECT",
+                    "reason": "Conflicting information requires additional verification.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 21.19783399393782,
+            "error": null
+        },
+        {
+            "id": "DE009",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.99,
+                "valid_from": "2026-11-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REJECT",
+            "predicted_action": "REJECT",
+            "correct": true,
+            "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+            "decision_details": {
+                "action": "REJECT",
+                "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REJECT",
+                        "reason": "Conflicting information requires additional verification."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [
+                    1
+                ],
+                "coexisting_ids": [],
+                "requires_review": true
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REJECT",
+                    "reason": "Conflicting information requires additional verification.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 20.39187499030959,
+            "error": null
+        },
+        {
+            "id": "DE010",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.12",
+                "content": "Server Atlas — python version: 3.12 (production).",
+                "context": "production",
+                "confidence": 0.85,
+                "valid_from": "2026-11-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "REJECT",
+            "predicted_action": "REJECT",
+            "correct": true,
+            "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+            "decision_details": {
+                "action": "REJECT",
+                "reason": "At least one existing memory conflicts with the incoming information and requires additional verification.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "REJECT",
+                        "reason": "Conflicting information requires additional verification."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [
+                    1
+                ],
+                "coexisting_ids": [],
+                "requires_review": true
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "REJECT",
+                    "reason": "Conflicting information requires additional verification.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9839291572570801,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 23.013875004835427,
+            "error": null
+        },
+        {
+            "id": "DE011",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.9",
+                "content": "Server Atlas — python version: 3.9 (production).",
+                "context": "production",
+                "confidence": 0.99,
+                "valid_from": "2026-09-01",
+                "is_update": true,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Older information should be preserved as historical evidence.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Older information should be preserved as historical evidence.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Older information should be preserved as historical evidence."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Older information should be preserved as historical evidence.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.988899827003479,
+                    "structured_conflict": true
+                }
+            ],
+            "latency_ms": 21.65470799081959,
+            "error": null
+        },
+        {
+            "id": "DE012",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "python version",
+                "object": "3.13",
+                "content": "Server Atlas — python version: 3.13 (testing).",
+                "context": "testing",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.898036539554596,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 21.84470799693372,
+            "error": null
+        },
+        {
+            "id": "DE013",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Birch",
+                "predicate": "python version",
+                "object": "3.13",
+                "content": "Server Birch — python version: 3.13 (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9974164962768555,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 21.218165988102555,
+            "error": null
+        },
+        {
+            "id": "DE014",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "operating system",
+                "object": "Ubuntu",
+                "content": "Server Atlas — operating system: Ubuntu (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "contradiction",
+                    "nli_confidence": 0.9788728952407837,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 28.795499994885176,
+            "error": null
+        },
+        {
+            "id": "DE015",
+            "existing_memories": [
+                {
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "context": "production",
+                    "confidence": 0.9,
+                    "valid_from": "2026-10-01",
+                    "is_update": false,
+                    "source": "Synthetic evaluation source",
+                    "id": 1,
+                    "status": "active"
+                }
+            ],
+            "new_memory": {
+                "subject": "Server Atlas",
+                "predicate": "ram capacity",
+                "object": "32 GB",
+                "content": "Server Atlas — ram capacity: 32 GB (production).",
+                "context": "production",
+                "confidence": 0.9,
+                "valid_from": "2026-10-01",
+                "is_update": false,
+                "source": "Synthetic evaluation source",
+                "id": 2,
+                "status": "active"
+            },
+            "expected_action": "COEXIST",
+            "predicted_action": "COEXIST",
+            "correct": true,
+            "reason": "Different entity, property or context.",
+            "decision_details": {
+                "action": "COEXIST",
+                "reason": "Different entity, property or context.",
+                "evaluated_count": 1,
+                "evaluations": [
+                    {
+                        "memory_id": 1,
+                        "content": "Server Atlas — python version: 3.11 (production).",
+                        "source": "Synthetic evaluation source",
+                        "confidence": 0.9,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context."
+                    }
+                ],
+                "replacement_ids": [],
+                "supporting_ids": [],
+                "conflicting_ids": [],
+                "coexisting_ids": [
+                    1
+                ],
+                "requires_review": false
+            },
+            "nli_evaluations": [
+                {
+                    "memory_id": 1,
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "nli_relationship": "neutral",
+                    "nli_confidence": 0.9981807470321655,
+                    "structured_conflict": false
+                }
+            ],
+            "latency_ms": 28.715499996906146,
+            "error": null
+        }
+    ],
+    "structured_reasoning_safeguards": {
+        "summary": {
+            "total_cases": 3,
+            "correct_decisions": 3,
+            "decision_accuracy": 1.0,
+            "nli_false_contradictions": 3,
+            "false_contradictions_corrected": 3,
+            "correction_rate": 1.0,
+            "runtime_errors": 0
+        },
+        "results": [
+            {
+                "id": "SAFE-NL011",
+                "existing_memories": [
+                    {
+                        "subject": "Server Atlas",
+                        "predicate": "python version",
+                        "object": "3.11",
+                        "content": "Server Atlas uses Python 3.11.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "context": "general",
+                        "valid_from": "2026-10-01",
+                        "valid_to": null,
+                        "status": "active",
+                        "is_update": false,
+                        "id": 1
+                    }
+                ],
+                "new_memory": {
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12",
+                    "content": "Server Birch uses Python 3.12.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 2
+                },
+                "expected_action": "COEXIST",
+                "predicted_action": "COEXIST",
+                "correct": true,
+                "reason": "Different entity, property or context.",
+                "decision_details": {
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "evaluated_count": 1,
+                    "evaluations": [
+                        {
+                            "memory_id": 1,
+                            "content": "Server Atlas uses Python 3.11.",
+                            "source": "Synthetic safeguard evaluation",
+                            "confidence": 0.9,
+                            "action": "COEXIST",
+                            "reason": "Different entity, property or context."
+                        }
+                    ],
+                    "replacement_ids": [],
+                    "supporting_ids": [],
+                    "conflicting_ids": [],
+                    "coexisting_ids": [
+                        1
+                    ],
+                    "requires_review": false
+                },
+                "nli_evaluations": [
+                    {
+                        "memory_id": 1,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context.",
+                        "nli_relationship": "contradiction",
+                        "nli_confidence": 0.9852147698402405,
+                        "structured_conflict": false
+                    }
+                ],
+                "latency_ms": 31.57937499054242,
+                "error": null,
+                "nli_relationship": "contradiction",
+                "nli_confidence": 0.9852147698402405,
+                "false_contradiction": true,
+                "corrected_by_safeguard": true
+            },
+            {
+                "id": "SAFE-NL013",
+                "existing_memories": [
+                    {
+                        "subject": "Mira",
+                        "predicate": "residence",
+                        "object": "Pune",
+                        "content": "Mira lives in Pune.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "context": "general",
+                        "valid_from": "2026-10-01",
+                        "valid_to": null,
+                        "status": "active",
+                        "is_update": false,
+                        "id": 1
+                    }
+                ],
+                "new_memory": {
+                    "subject": "Mira",
+                    "predicate": "preferred language",
+                    "object": "Java",
+                    "content": "Mira prefers Java.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 2
+                },
+                "expected_action": "COEXIST",
+                "predicted_action": "COEXIST",
+                "correct": true,
+                "reason": "Different entity, property or context.",
+                "decision_details": {
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "evaluated_count": 1,
+                    "evaluations": [
+                        {
+                            "memory_id": 1,
+                            "content": "Mira lives in Pune.",
+                            "source": "Synthetic safeguard evaluation",
+                            "confidence": 0.9,
+                            "action": "COEXIST",
+                            "reason": "Different entity, property or context."
+                        }
+                    ],
+                    "replacement_ids": [],
+                    "supporting_ids": [],
+                    "conflicting_ids": [],
+                    "coexisting_ids": [
+                        1
+                    ],
+                    "requires_review": false
+                },
+                "nli_evaluations": [
+                    {
+                        "memory_id": 1,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context.",
+                        "nli_relationship": "contradiction",
+                        "nli_confidence": 0.870493471622467,
+                        "structured_conflict": false
+                    }
+                ],
+                "latency_ms": 31.863958007306792,
+                "error": null,
+                "nli_relationship": "contradiction",
+                "nli_confidence": 0.870493471622467,
+                "false_contradiction": true,
+                "corrected_by_safeguard": true
+            },
+            {
+                "id": "SAFE-NL014",
+                "existing_memories": [
+                    {
+                        "subject": "Project Aurora",
+                        "predicate": "project status",
+                        "object": "completed",
+                        "content": "Project Aurora is completed.",
+                        "source": "Synthetic safeguard evaluation",
+                        "confidence": 0.9,
+                        "context": "general",
+                        "valid_from": "2026-10-01",
+                        "valid_to": null,
+                        "status": "active",
+                        "is_update": false,
+                        "id": 1
+                    }
+                ],
+                "new_memory": {
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending",
+                    "content": "Project Beacon is pending.",
+                    "source": "Synthetic safeguard evaluation",
+                    "confidence": 0.9,
+                    "context": "general",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "is_update": false,
+                    "id": 2
+                },
+                "expected_action": "COEXIST",
+                "predicted_action": "COEXIST",
+                "correct": true,
+                "reason": "Different entity, property or context.",
+                "decision_details": {
+                    "action": "COEXIST",
+                    "reason": "Different entity, property or context.",
+                    "evaluated_count": 1,
+                    "evaluations": [
+                        {
+                            "memory_id": 1,
+                            "content": "Project Aurora is completed.",
+                            "source": "Synthetic safeguard evaluation",
+                            "confidence": 0.9,
+                            "action": "COEXIST",
+                            "reason": "Different entity, property or context."
+                        }
+                    ],
+                    "replacement_ids": [],
+                    "supporting_ids": [],
+                    "conflicting_ids": [],
+                    "coexisting_ids": [
+                        1
+                    ],
+                    "requires_review": false
+                },
+                "nli_evaluations": [
+                    {
+                        "memory_id": 1,
+                        "action": "COEXIST",
+                        "reason": "Different entity, property or context.",
+                        "nli_relationship": "contradiction",
+                        "nli_confidence": 0.9966957569122314,
+                        "structured_conflict": false
+                    }
+                ],
+                "latency_ms": 31.43337499932386,
+                "error": null,
+                "nli_relationship": "contradiction",
+                "nli_confidence": 0.9966957569122314,
+                "false_contradiction": true,
+                "corrected_by_safeguard": true
+            }
+        ]
+    }
+}

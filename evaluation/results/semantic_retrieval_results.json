@@ -1,0 +1,615 @@
+{
+    "evaluation": "semantic_retrieval",
+    "dataset_version": "0.1",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reference_date": "2026-12-05",
+    "top_k": 5,
+    "min_similarity": 0.3,
+    "corpus_size": 12,
+    "summary": {
+        "total_cases": 6,
+        "answerable_cases": 6,
+        "unanswerable_cases": 0,
+        "runtime_errors": 0,
+        "mrr_at_5": 1.0,
+        "abstention_accuracy": null,
+        "ranking_mode_distribution": {
+            "ENTITY_AWARE": 6
+        },
+        "latency": {
+            "count": 6,
+            "average_ms": 847.467951166133,
+            "minimum_ms": 78.40341699193232,
+            "maximum_ms": 4504.101375001483,
+            "median_ms": 88.03966600680724,
+            "p95_ms": 4504.101375001483
+        },
+        "hit_at_1": 1.0,
+        "precision_at_1": 1.0,
+        "recall_at_1": 1.0,
+        "hit_at_3": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "hit_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0
+    },
+    "results": [
+        {
+            "id": "RE001",
+            "query": "What Python version does Server Atlas use in production?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M02"
+            ],
+            "retrieved_memory_ids": [
+                "M02",
+                "M11",
+                "M05",
+                "M04"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 2,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.8963869214057922,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.9278321528434752,
+                    "dataset_id": "M02"
+                },
+                {
+                    "id": 11,
+                    "subject": "Server Atlas",
+                    "predicate": "operating system",
+                    "object": "Fedora",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5963550806045532,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.7478130483627319,
+                    "dataset_id": "M11"
+                },
+                {
+                    "id": 5,
+                    "subject": "Server Atlas",
+                    "predicate": "ram capacity",
+                    "object": "32 GB",
+                    "content": "Server Atlas — ram capacity: 32 GB (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5011207461357117,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.690672447681427,
+                    "dataset_id": "M05"
+                },
+                {
+                    "id": 4,
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12",
+                    "content": "Server Birch — python version: 3.12 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5939777493476868,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.546386649608612,
+                    "dataset_id": "M04"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 4504.101375001483,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE002",
+            "query": "Which Python version runs on Server Birch?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M04"
+            ],
+            "retrieved_memory_ids": [
+                "M04",
+                "M06",
+                "M02",
+                "M11"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 4,
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12",
+                    "content": "Server Birch — python version: 3.12 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.8447002172470093,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.8968201303482055,
+                    "dataset_id": "M04"
+                },
+                {
+                    "id": 6,
+                    "subject": "Server Birch",
+                    "predicate": "operating system",
+                    "object": "Ubuntu",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5635769367218018,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.7281461620330811,
+                    "dataset_id": "M06"
+                },
+                {
+                    "id": 2,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5655456185340881,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.5293273711204529,
+                    "dataset_id": "M02"
+                },
+                {
+                    "id": 11,
+                    "subject": "Server Atlas",
+                    "predicate": "operating system",
+                    "object": "Fedora",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.39046692848205566,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.4242801570892334,
+                    "dataset_id": "M11"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 91.57116600545123,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE003",
+            "query": "How much RAM does Server Atlas have?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M05"
+            ],
+            "retrieved_memory_ids": [
+                "M05",
+                "M02",
+                "M11"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 5,
+                    "subject": "Server Atlas",
+                    "predicate": "ram capacity",
+                    "object": "32 GB",
+                    "content": "Server Atlas — ram capacity: 32 GB (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.8718438744544983,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.9131063246726989,
+                    "dataset_id": "M05"
+                },
+                {
+                    "id": 2,
+                    "subject": "Server Atlas",
+                    "predicate": "python version",
+                    "object": "3.11",
+                    "content": "Server Atlas — python version: 3.11 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5479113459587097,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.7187468075752259,
+                    "dataset_id": "M02"
+                },
+                {
+                    "id": 11,
+                    "subject": "Server Atlas",
+                    "predicate": "operating system",
+                    "object": "Fedora",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5307497382164001,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server atlas"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.70844984292984,
+                    "dataset_id": "M11"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 78.40341699193232,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE004",
+            "query": "Which operating system runs on Server Birch?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M06"
+            ],
+            "retrieved_memory_ids": [
+                "M06",
+                "M04",
+                "M11",
+                "M05"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 6,
+                    "subject": "Server Birch",
+                    "predicate": "operating system",
+                    "object": "Ubuntu",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.8689219355583191,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.9113531613349914,
+                    "dataset_id": "M06"
+                },
+                {
+                    "id": 4,
+                    "subject": "Server Birch",
+                    "predicate": "python version",
+                    "object": "3.12",
+                    "content": "Server Birch — python version: 3.12 (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.5890880823135376,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.7434528493881225,
+                    "dataset_id": "M04"
+                },
+                {
+                    "id": 11,
+                    "subject": "Server Atlas",
+                    "predicate": "operating system",
+                    "object": "Fedora",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.551116406917572,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.5206698441505432,
+                    "dataset_id": "M11"
+                },
+                {
+                    "id": 5,
+                    "subject": "Server Atlas",
+                    "predicate": "ram capacity",
+                    "object": "32 GB",
+                    "content": "Server Atlas — ram capacity: 32 GB (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.3627772033214569,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "server birch"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.4076663219928741,
+                    "dataset_id": "M05"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 78.9892499888083,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE005",
+            "query": "Where does Mira live?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M10"
+            ],
+            "retrieved_memory_ids": [
+                "M10"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 10,
+                    "subject": "Mira",
+                    "predicate": "residence",
+                    "object": "Pune",
+                    "content": "Mira — residence: Pune (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.6357855200767517,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "mira"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.771471312046051,
+                    "dataset_id": "M10"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 247.23433300096076,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE006",
+            "query": "What is the status of Project Beacon?",
+            "context": "production",
+            "as_of": "2026-11-15",
+            "expected_memory_ids": [
+                "M12"
+            ],
+            "retrieved_memory_ids": [
+                "M12",
+                "M08"
+            ],
+            "retrieved_memories": [
+                {
+                    "id": 12,
+                    "subject": "Project Beacon",
+                    "predicate": "project status",
+                    "object": "pending",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-10-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.8473941087722778,
+                    "entity_match": 1,
+                    "matched_entities": [
+                        "project beacon"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.8984364652633667,
+                    "dataset_id": "M12"
+                },
+                {
+                    "id": 8,
+                    "subject": "Project Aurora",
+                    "predicate": "project status",
+                    "object": "completed",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "source": "Synthetic evaluation source",
+                    "confidence": 0.95,
+                    "context": "production",
+                    "valid_from": "2026-11-01",
+                    "valid_to": null,
+                    "status": "active",
+                    "created_at": "2026-12-06 07:03:46",
+                    "similarity": 0.48457324504852295,
+                    "entity_match": 0,
+                    "matched_entities": [
+                        "project beacon"
+                    ],
+                    "ranking_mode": "ENTITY_AWARE",
+                    "ranking_score": 0.48074394702911377,
+                    "dataset_id": "M08"
+                }
+            ],
+            "reciprocal_rank": 1.0,
+            "has_expected_answer": true,
+            "abstention_correct": null,
+            "latency_ms": 84.50816600816324,
+            "error": null,
+            "hit_at_1": 1.0,
+            "precision_at_1": 1.0,
+            "recall_at_1": 1.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        }
+    ]
+}

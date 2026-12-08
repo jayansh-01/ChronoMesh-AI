@@ -1,0 +1,591 @@
+{
+    "dataset_version": "challenge_v0_1",
+    "description": "Synthetic challenging retrieval benchmark for ChronoMesh AI",
+    "retrieval_corpus": [
+        {
+            "id": "C01",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "object": "3.11",
+            "content": "Server Atlas runs Python 3.11.",
+            "confidence": 0.82,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C02",
+            "subject": "Server Altas",
+            "predicate": "python version",
+            "object": "3.12",
+            "content": "Server Altas uses Python 3.12.",
+            "confidence": 0.98,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C03",
+            "subject": "Server Atlas Backup",
+            "predicate": "python version",
+            "object": "3.13",
+            "content": "Server Atlas Backup uses Python 3.13.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C04",
+            "subject": "Server Atlas Testing",
+            "predicate": "python version",
+            "object": "3.10",
+            "content": "Server Atlas Testing runs Python 3.10.",
+            "confidence": 0.97,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C05",
+            "subject": "Server Atlas",
+            "predicate": "ram capacity",
+            "object": "32 GB",
+            "content": "Server Atlas has 32 GB of RAM.",
+            "confidence": 0.95,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C06",
+            "subject": "Server Atlas Backup",
+            "predicate": "ram capacity",
+            "object": "64 GB",
+            "content": "Server Atlas Backup has 64 GB of RAM.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C07",
+            "subject": "Server Atlas",
+            "predicate": "operating system",
+            "object": "Ubuntu",
+            "content": "Server Atlas runs Ubuntu.",
+            "confidence": 0.85,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C08",
+            "subject": "Server Altas",
+            "predicate": "operating system",
+            "object": "Fedora",
+            "content": "Server Altas runs Fedora.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C09",
+            "subject": "Project Orion",
+            "predicate": "project status",
+            "object": "completed",
+            "content": "Project Orion has successfully finished.",
+            "confidence": 0.8,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C10",
+            "subject": "Project Orion Plus",
+            "predicate": "project status",
+            "object": "pending",
+            "content": "Project Orion Plus is currently pending.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C11",
+            "subject": "Project Horizon",
+            "predicate": "project status",
+            "object": "in progress",
+            "content": "Project Horizon is in progress.",
+            "confidence": 0.96,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C12",
+            "subject": "Project Orien",
+            "predicate": "project status",
+            "object": "cancelled",
+            "content": "Project Orien has been cancelled.",
+            "confidence": 0.98,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C13",
+            "subject": "Arun Sharma",
+            "predicate": "residence",
+            "object": "Pune",
+            "content": "Arun Sharma lives in Pune.",
+            "confidence": 0.8,
+            "context": "general",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C14",
+            "subject": "Arun Kumar",
+            "predicate": "residence",
+            "object": "Mumbai",
+            "content": "Arun Kumar lives in Mumbai.",
+            "confidence": 0.99,
+            "context": "general",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C15",
+            "subject": "Arun Sharma",
+            "predicate": "preferred language",
+            "object": "Python",
+            "content": "Arun Sharma prefers Python.",
+            "confidence": 0.82,
+            "context": "general",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C16",
+            "subject": "Arun Kumar",
+            "predicate": "preferred language",
+            "object": "Java",
+            "content": "Arun Kumar prefers Java.",
+            "confidence": 0.98,
+            "context": "general",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C17",
+            "subject": "Database Mercury",
+            "predicate": "database version",
+            "object": "PostgreSQL 16",
+            "content": "Database Mercury runs PostgreSQL 16.",
+            "confidence": 0.82,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C18",
+            "subject": "Database Mercury Replica",
+            "predicate": "database version",
+            "object": "PostgreSQL 17",
+            "content": "Database Mercury Replica uses PostgreSQL 17.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C19",
+            "subject": "Database Neptune",
+            "predicate": "database version",
+            "object": "MySQL 8",
+            "content": "Database Neptune runs MySQL 8.",
+            "confidence": 0.98,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C20",
+            "subject": "Database Mercury",
+            "predicate": "ram capacity",
+            "object": "16 GB",
+            "content": "Database Mercury has 16 GB of RAM.",
+            "confidence": 0.95,
+            "context": "production",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C21",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "object": "3.13",
+            "content": "Server Atlas uses Python 3.13.",
+            "confidence": 0.99,
+            "context": "testing",
+            "status": "active",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C22",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "object": "3.9",
+            "content": "Server Atlas uses Python 3.9.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "historical",
+            "valid_from": "2026-08-01",
+            "valid_to": "2026-10-01",
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C23",
+            "subject": "Server Atlas",
+            "predicate": "python version",
+            "object": "3.14",
+            "content": "Server Atlas uses Python 3.14.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "conflicting",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        },
+        {
+            "id": "C24",
+            "subject": "Project Orion",
+            "predicate": "project status",
+            "object": "cancelled",
+            "content": "Project Orion has been cancelled.",
+            "confidence": 0.99,
+            "context": "production",
+            "status": "rejected",
+            "valid_from": "2026-10-01",
+            "valid_to": null,
+            "source": "Synthetic challenge source"
+        }
+    ],
+    "retrieval_queries": [
+        {
+            "id": "CH001",
+            "query": "Which Python version does Server Atlas use?",
+            "expected_memory_ids": [
+                "C01"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH002",
+            "query": "What Python release is installed on Server Altas?",
+            "expected_memory_ids": [
+                "C02"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH003",
+            "query": "Which Python version is running on Server Atlas Backup?",
+            "expected_memory_ids": [
+                "C03"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH004",
+            "query": "What Python interpreter does Server Atlas Testing run?",
+            "expected_memory_ids": [
+                "C04"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH005",
+            "query": "How much memory is available on Server Atlas?",
+            "expected_memory_ids": [
+                "C05"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH006",
+            "query": "What is the RAM capacity of Server Atlas Backup?",
+            "expected_memory_ids": [
+                "C06"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH007",
+            "query": "Which OS is installed on Server Atlas?",
+            "expected_memory_ids": [
+                "C07"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH008",
+            "query": "What operating system powers Server Altas?",
+            "expected_memory_ids": [
+                "C08"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH009",
+            "query": "Has Project Orion finished?",
+            "expected_memory_ids": [
+                "C09"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH010",
+            "query": "What is the current status of Project Orion Plus?",
+            "expected_memory_ids": [
+                "C10"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH011",
+            "query": "What stage has Project Horizon reached?",
+            "expected_memory_ids": [
+                "C11"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "paraphrase"
+        },
+        {
+            "id": "CH012",
+            "query": "What happened to Project Orien?",
+            "expected_memory_ids": [
+                "C12"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH013",
+            "query": "Where does Arun Sharma reside?",
+            "expected_memory_ids": [
+                "C13"
+            ],
+            "context": "general",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH014",
+            "query": "Which city is Arun Kumar living in?",
+            "expected_memory_ids": [
+                "C14"
+            ],
+            "context": "general",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH015",
+            "query": "Which programming language does Arun Sharma favor?",
+            "expected_memory_ids": [
+                "C15"
+            ],
+            "context": "general",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH016",
+            "query": "What is Arun Kumar's preferred programming language?",
+            "expected_memory_ids": [
+                "C16"
+            ],
+            "context": "general",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH017",
+            "query": "Which database software version powers Database Mercury?",
+            "expected_memory_ids": [
+                "C17"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "similar_entities"
+        },
+        {
+            "id": "CH018",
+            "query": "What database release does Database Mercury Replica use?",
+            "expected_memory_ids": [
+                "C18"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "overlapping_entities"
+        },
+        {
+            "id": "CH019",
+            "query": "Which database version is running on Database Neptune?",
+            "expected_memory_ids": [
+                "C19"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH020",
+            "query": "How much RAM does Database Mercury have?",
+            "expected_memory_ids": [
+                "C20"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "competing_properties"
+        },
+        {
+            "id": "CH021",
+            "query": "Which Python version does Server Atlas use?",
+            "expected_memory_ids": [
+                "C21"
+            ],
+            "context": "testing",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "context_isolation"
+        },
+        {
+            "id": "CH022",
+            "query": "What is the current Python version of Server Atlas?",
+            "expected_memory_ids": [
+                "C01"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "invalid_status_exclusion"
+        },
+        {
+            "id": "CH023",
+            "query": "Is Project Orion finished?",
+            "expected_memory_ids": [
+                "C09"
+            ],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "invalid_status_exclusion"
+        },
+        {
+            "id": "CH024",
+            "query": "What is the weather forecast for tomorrow?",
+            "expected_memory_ids": [],
+            "context": null,
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "unanswerable"
+        },
+        {
+            "id": "CH025",
+            "query": "Which Python version does Server Unknown use?",
+            "expected_memory_ids": [],
+            "context": "production",
+            "as_of": "2026-12-05",
+            "group": "semantic",
+            "category": "unknown_entity"
+        }
+    ]
+}

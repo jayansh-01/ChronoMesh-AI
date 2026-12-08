@@ -1,0 +1,345 @@
+{
+    "benchmark": "chronomesh_ollama_performance",
+    "timestamp": "2026-12-06T07:52:49.451197+00:00",
+    "system": {
+        "operating_system": "Darwin",
+        "os_version": "25.6.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "architecture": "arm64",
+        "processor": "Apple M1",
+        "physical_cpu_cores": 8,
+        "logical_cpu_cores": 8,
+        "total_ram_gib": 8.0,
+        "available_ram_gib": 1.49,
+        "python_version": "3.12.5"
+    },
+    "model": "qwen2.5:1.5b",
+    "model_information": {
+        "name": "qwen2.5:1.5b",
+        "model": "qwen2.5:1.5b",
+        "modified_at": "2026-12-05T18:44:07.32099372+05:30",
+        "size": 986061892,
+        "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+        "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+                "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+        },
+        "capabilities": [
+            "completion",
+            "tools"
+        ]
+    },
+    "ollama_version": "0.40.21",
+    "methodology": {
+        "requested_runs": 3,
+        "warmup_runs": 3,
+        "unique_dataset_cases": 10,
+        "temperature": 0,
+        "seed": 42,
+        "context_length": 2048,
+        "structured_output_schema": true,
+        "cold_start": "First request after verified model unload",
+        "filesystem_cache_cleared": false,
+        "initially_loaded": false,
+        "memory_measurement": "Sampled process RSS in MiB",
+        "benchmark_scope": "Direct Ollama extraction API; not complete hybrid ingestion",
+        "database_modified": false
+    },
+    "cold_start": {
+        "case_id": "OL001",
+        "input": "Python 3.13 is installed on Server Grove.",
+        "expected": {
+            "subject": "Server Grove",
+            "predicate": "python version",
+            "object": "3.13"
+        },
+        "predicted": {
+            "subject": "Python 3.13",
+            "predicate": "operating system",
+            "object": "Server Grove"
+        },
+        "raw_output": "{\n  \"subject\": \"Python 3.13\",\n  \"predicate\": \"operating system\",\n  \"object\": \"Server Grove\"\n}",
+        "valid_json": true,
+        "parsing_error": null,
+        "exact_match": false,
+        "wall_latency_ms": 2574.152707995381,
+        "api_total_duration_ms": 2567.464708,
+        "model_loading_ms": 1579.488333,
+        "prompt_evaluation_ms": 297.783,
+        "generation_ms": 679.174,
+        "prompt_tokens": 130,
+        "generated_tokens": 32,
+        "prompt_tokens_per_second": 436.55950809817887,
+        "generation_tokens_per_second": 47.1160556793988,
+        "done_reason": "stop"
+    },
+    "summary": {
+        "total_runs": 3,
+        "unique_cases": 3,
+        "correct_extractions": 2,
+        "incorrect_extractions": 1,
+        "exact_match_accuracy": 0.6666666666666666,
+        "valid_json_rate": 1.0,
+        "latency": {
+            "total_runs": 3,
+            "average_ms": 689.9049446656136,
+            "median_ms": 675.6705839943606,
+            "minimum_ms": 623.6226250039181,
+            "maximum_ms": 770.421624998562,
+            "p95_ms": 770.421624998562,
+            "standard_deviation_ms": 74.42747723553684,
+            "throughput_per_second": 1.4494750439637518
+        },
+        "average_api_duration_ms": 683.0759166666667,
+        "average_loading_ms": 2.3784723333333333,
+        "average_prompt_evaluation_ms": 68.865,
+        "average_generation_ms": 607.4206666666666,
+        "average_generated_tokens": 28.666666666666668,
+        "average_prompt_tokens_per_second": 1883.6415702143452,
+        "average_generation_tokens_per_second": 47.18729338510346
+    },
+    "resources": {
+        "maximum_python_rss_mib": 28.640625,
+        "maximum_ollama_rss_mib": 34.125,
+        "samples": [
+            {
+                "python_rss_mib": 28.640625,
+                "ollama_process_count": 2,
+                "ollama_total_sampled_rss_mib": 25.125,
+                "available_system_ram_mib": 1525.046875,
+                "ollama_processes": [
+                    {
+                        "pid": 37471,
+                        "name": "Ollama",
+                        "rss_mib": 11.5
+                    },
+                    {
+                        "pid": 37477,
+                        "name": "ollama",
+                        "rss_mib": 13.625
+                    }
+                ]
+            },
+            {
+                "python_rss_mib": 25.953125,
+                "ollama_process_count": 2,
+                "ollama_total_sampled_rss_mib": 33.84375,
+                "available_system_ram_mib": 1092.25,
+                "ollama_processes": [
+                    {
+                        "pid": 37471,
+                        "name": "Ollama",
+                        "rss_mib": 11.46875
+                    },
+                    {
+                        "pid": 37477,
+                        "name": "ollama",
+                        "rss_mib": 22.375
+                    }
+                ]
+            },
+            {
+                "python_rss_mib": 18.9375,
+                "ollama_process_count": 2,
+                "ollama_total_sampled_rss_mib": 34.125,
+                "available_system_ram_mib": 1120.0625,
+                "ollama_processes": [
+                    {
+                        "pid": 37471,
+                        "name": "Ollama",
+                        "rss_mib": 13.59375
+                    },
+                    {
+                        "pid": 37477,
+                        "name": "ollama",
+                        "rss_mib": 20.53125
+                    }
+                ]
+            },
+            {
+                "python_rss_mib": 19.421875,
+                "ollama_process_count": 2,
+                "ollama_total_sampled_rss_mib": 32.953125,
+                "available_system_ram_mib": 1046.828125,
+                "ollama_processes": [
+                    {
+                        "pid": 37471,
+                        "name": "Ollama",
+                        "rss_mib": 13.15625
+                    },
+                    {
+                        "pid": 37477,
+                        "name": "ollama",
+                        "rss_mib": 19.796875
+                    }
+                ]
+            },
+            {
+                "python_rss_mib": 19.8125,
+                "ollama_process_count": 2,
+                "ollama_total_sampled_rss_mib": 32.59375,
+                "available_system_ram_mib": 1053.765625,
+                "ollama_processes": [
+                    {
+                        "pid": 37471,
+                        "name": "Ollama",
+                        "rss_mib": 13.046875
+                    },
+                    {
+                        "pid": 37477,
+                        "name": "ollama",
+                        "rss_mib": 19.546875
+                    }
+                ]
+            }
+        ]
+    },
+    "running_models": [
+        {
+            "name": "qwen2.5:1.5b",
+            "model": "qwen2.5:1.5b",
+            "size": 1108554546,
+            "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "parameter_size": "1.5B",
+                "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-06T13:32:49.412445+05:30",
+            "size_vram": 1108554546,
+            "context_length": 2048,
+            "runner": "llamacpp"
+        }
+    ],
+    "results": [
+        {
+            "case_id": "OL001",
+            "input": "Python 3.13 is installed on Server Grove.",
+            "expected": {
+                "subject": "Server Grove",
+                "predicate": "python version",
+                "object": "3.13"
+            },
+            "predicted": {
+                "subject": "Python 3.13",
+                "predicate": "operating system",
+                "object": "Server Grove"
+            },
+            "raw_output": "{\n  \"subject\": \"Python 3.13\",\n  \"predicate\": \"operating system\",\n  \"object\": \"Server Grove\"\n}",
+            "valid_json": true,
+            "parsing_error": null,
+            "exact_match": false,
+            "wall_latency_ms": 770.421624998562,
+            "api_total_duration_ms": 763.151959,
+            "model_loading_ms": 3.705792,
+            "prompt_evaluation_ms": 77.861,
+            "generation_ms": 676.946,
+            "prompt_tokens": 130,
+            "generated_tokens": 32,
+            "prompt_tokens_per_second": 1669.642054430331,
+            "generation_tokens_per_second": 47.27112650048896,
+            "done_reason": "stop"
+        },
+        {
+            "case_id": "OL002",
+            "input": "The operating system on Server Hazel is Debian.",
+            "expected": {
+                "subject": "Server Hazel",
+                "predicate": "operating system",
+                "object": "Debian"
+            },
+            "predicted": {
+                "subject": "Server Hazel",
+                "predicate": "operating system",
+                "object": "Debian"
+            },
+            "raw_output": "{\n  \"subject\": \"Server Hazel\",\n  \"predicate\": \"operating system\",\n  \"object\": \"Debian\"\n}",
+            "valid_json": true,
+            "parsing_error": null,
+            "exact_match": true,
+            "wall_latency_ms": 675.6705839943606,
+            "api_total_duration_ms": 669.080166,
+            "model_loading_ms": 1.538,
+            "prompt_evaluation_ms": 70.416,
+            "generation_ms": 592.768,
+            "prompt_tokens": 127,
+            "generated_tokens": 28,
+            "prompt_tokens_per_second": 1803.5673710520336,
+            "generation_tokens_per_second": 47.23601813863097,
+            "done_reason": "stop"
+        },
+        {
+            "case_id": "OL003",
+            "input": "Arun prefers Python as his programming language.",
+            "expected": {
+                "subject": "Arun",
+                "predicate": "preferred language",
+                "object": "Python"
+            },
+            "predicted": {
+                "subject": "Arun",
+                "predicate": "preferred language",
+                "object": "Python"
+            },
+            "raw_output": "{\n  \"subject\": \"Arun\",\n  \"predicate\": \"preferred language\",\n  \"object\": \"Python\"\n}",
+            "valid_json": true,
+            "parsing_error": null,
+            "exact_match": true,
+            "wall_latency_ms": 623.6226250039181,
+            "api_total_duration_ms": 616.995625,
+            "model_loading_ms": 1.891625,
+            "prompt_evaluation_ms": 58.318,
+            "generation_ms": 552.548,
+            "prompt_tokens": 127,
+            "generated_tokens": 26,
+            "prompt_tokens_per_second": 2177.7152851606706,
+            "generation_tokens_per_second": 47.05473551619045,
+            "done_reason": "stop"
+        }
+    ],
+    "failures": [
+        {
+            "case_id": "OL001",
+            "input": "Python 3.13 is installed on Server Grove.",
+            "expected": {
+                "subject": "Server Grove",
+                "predicate": "python version",
+                "object": "3.13"
+            },
+            "predicted": {
+                "subject": "Python 3.13",
+                "predicate": "operating system",
+                "object": "Server Grove"
+            },
+            "raw_output": "{\n  \"subject\": \"Python 3.13\",\n  \"predicate\": \"operating system\",\n  \"object\": \"Server Grove\"\n}",
+            "valid_json": true,
+            "parsing_error": null,
+            "exact_match": false,
+            "wall_latency_ms": 770.421624998562,
+            "api_total_duration_ms": 763.151959,
+            "model_loading_ms": 3.705792,
+            "prompt_evaluation_ms": 77.861,
+            "generation_ms": 676.946,
+            "prompt_tokens": 130,
+            "generated_tokens": 32,
+            "prompt_tokens_per_second": 1669.642054430331,
+            "generation_tokens_per_second": 47.27112650048896,
+            "done_reason": "stop"
+        }
+    ],
+    "errors": []
+}

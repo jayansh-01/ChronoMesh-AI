@@ -1,0 +1,463 @@
+{
+    "keyword": [],
+    "semantic": [],
+    "confidence": [
+        {
+            "id": "RE001",
+            "method": "confidence",
+            "query": "What Python version does Server Atlas use in production?",
+            "expected_memory_ids": [
+                "M02"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.836499995784834,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0
+        },
+        {
+            "id": "RE002",
+            "method": "confidence",
+            "query": "Which Python version runs on Server Birch?",
+            "expected_memory_ids": [
+                "M04"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.4682910075644031,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0
+        },
+        {
+            "id": "RE003",
+            "method": "confidence",
+            "query": "How much RAM does Server Atlas have?",
+            "expected_memory_ids": [
+                "M05"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.0,
+            "abstention_correct": null,
+            "latency_ms": 0.47774999984540045,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 0.0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0
+        },
+        {
+            "id": "RE004",
+            "method": "confidence",
+            "query": "Which operating system runs on Server Birch?",
+            "expected_memory_ids": [
+                "M06"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.2,
+            "abstention_correct": null,
+            "latency_ms": 0.5508749891305342,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE005",
+            "method": "confidence",
+            "query": "Where does Mira live?",
+            "expected_memory_ids": [
+                "M10"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.25,
+            "abstention_correct": null,
+            "latency_ms": 0.42145799670834094,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 0.0,
+            "precision_at_3": 0.0,
+            "recall_at_3": 0.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": "RE006",
+            "method": "confidence",
+            "query": "What is the status of Project Beacon?",
+            "expected_memory_ids": [
+                "M12"
+            ],
+            "retrieved_memory_ids": [
+                "M08",
+                "M12",
+                "M11",
+                "M10",
+                "M06"
+            ],
+            "ranked_memories": [
+                {
+                    "dataset_id": "M08",
+                    "content": "Project Aurora — project status: completed (production).",
+                    "subject": "Project Aurora",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M12",
+                    "content": "Project Beacon — project status: pending (production).",
+                    "subject": "Project Beacon",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M11",
+                    "content": "Server Atlas — operating system: Fedora (production).",
+                    "subject": "Server Atlas",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M10",
+                    "content": "Mira — residence: Pune (production).",
+                    "subject": "Mira",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                },
+                {
+                    "dataset_id": "M06",
+                    "content": "Server Birch — operating system: Ubuntu (production).",
+                    "subject": "Server Birch",
+                    "confidence": 0.95,
+                    "similarity": null,
+                    "entity_match": null,
+                    "score": 0.95
+                }
+            ],
+            "answerable": true,
+            "reciprocal_rank": 0.5,
+            "abstention_correct": null,
+            "latency_ms": 0.5171249940758571,
+            "error": null,
+            "hit_at_1": 0.0,
+            "precision_at_1": 0.0,
+            "recall_at_1": 0.0,
+            "hit_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "hit_at_5": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0
+        }
+    ],
+    "chronomesh": []
+}

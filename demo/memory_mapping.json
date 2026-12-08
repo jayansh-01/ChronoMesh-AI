@@ -1,0 +1,17 @@
+{
+  "atlas_python": 1,
+  "atlas_ram": 2,
+  "atlas_os": 3,
+  "birch_python": 4,
+  "birch_ram": 5,
+  "birch_database": 6,
+  "cedar_python": 7,
+  "cedar_ram": 8,
+  "atlas_testing_python": 9,
+  "orion_status": 10,
+  "backend_service": 11,
+  "analytics_pipeline": 12,
+  "reporting_service": 13,
+  "dashboard_service": 14,
+  "documentation_service": 15
+}

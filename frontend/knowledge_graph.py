@@ -80,7 +80,6 @@ def filter_memory_graph(
         ]
 
         if subjects:
-
             matched = any(
                 graph.nodes[parent]["label"] in subjects
                 for parent in subject_nodes
@@ -147,7 +146,6 @@ def generate_graph_html(
         cdn_resources="in_line"
     )
 
-    # Create graph nodes.
     for node_id, data in graph.nodes(data=True):
 
         node_type = data["node_type"]
@@ -156,7 +154,7 @@ def generate_graph_html(
 
             label = data["label"]
             shape = "dot"
-            size = 32
+            size = 28
 
         elif node_type == "memory":
 
@@ -166,19 +164,19 @@ def generate_graph_html(
             )
 
             shape = "box"
-            size = 24
+            size = 20
 
         else:
 
             label = data["label"]
             shape = "diamond"
-            size = 22
+            size = 20
 
         label = str(label)
 
-        if len(label) > 45:
+        if len(label) > 65:
 
-            label = label[:42] + "..."
+            label = label[:62] + "..."
 
         network.add_node(
             node_id,
@@ -187,18 +185,13 @@ def generate_graph_html(
             color=data["color"],
             shape=shape,
             size=size,
-            borderWidth=2,
-            margin=12,
+            borderWidth=1,
             font={
-                "size": 16,
-                "color": "#e2e8f0",
-                "face": "Arial",
-                "strokeWidth": 2,
-                "strokeColor": "#0e1322"
+                "size": 15,
+                "color": "#e2e8f0"
             }
         )
 
-    # Create graph relationships.
     for index, (source, target, key, data) in enumerate(
         graph.edges(keys=True, data=True)
     ):
@@ -231,75 +224,49 @@ def generate_graph_html(
                 "#94a3b8"
             ),
             arrows="to",
-            width=2
+            width=1.5
         )
 
-    # Configure interactive graph behavior.
     options = {
-
-        "autoResize": True,
-
         "interaction": {
             "hover": True,
             "dragNodes": True,
             "dragView": True,
             "zoomView": True,
             "navigationButtons": True,
-            "tooltipDelay": 150,
             "keyboard": {
                 "enabled": False
             }
         },
-
         "layout": {
-            "randomSeed": 42,
-            "improvedLayout": True
+            "randomSeed": 42
         },
-
         "physics": {
             "enabled": enable_physics,
             "solver": "barnesHut",
-
             "barnesHut": {
-                "gravitationalConstant": -1800,
-                "centralGravity": 0.8,
-                "springLength": 140,
-                "springConstant": 0.06,
-                "damping": 0.4,
-                "avoidOverlap": 0.6
+                "gravitationalConstant": -8000,
+                "centralGravity": 0.3,
+                "springLength": 180,
+                "springConstant": 0.04,
+                "damping": 0.09,
+                "avoidOverlap": 0.5
             },
-
-            "maxVelocity": 30,
-            "minVelocity": 0.5,
-
             "stabilization": {
                 "enabled": True,
-                "iterations": 1000,
-                "updateInterval": 50,
-                "fit": True
+                "iterations": 500
             }
         },
-
         "edges": {
-
             "smooth": {
                 "enabled": True,
-                "type": "continuous"
+                "type": "dynamic"
             },
-
             "font": {
-                "size": 12,
+                "size": 11,
                 "color": "#cbd5e1",
-                "strokeWidth": 4,
-                "strokeColor": "#0e1322",
-                "align": "middle"
-            },
-
-            "arrows": {
-                "to": {
-                    "enabled": True,
-                    "scaleFactor": 0.7
-                }
+                "strokeWidth": 3,
+                "strokeColor": "#0e1322"
             }
         }
     }
@@ -402,7 +369,6 @@ def serialize_graph(graph):
             for node_id, attributes
             in graph.nodes(data=True)
         ],
-
         "edges": [
             {
                 "source": source,
@@ -517,24 +483,15 @@ def render_node_details(graph):
 
         data = memories[selected]
 
-        st.write(
-            "**Original Evidence:**",
-            data["label"]
-        )
+        st.write("**Original Evidence:**", data["label"])
 
         left, right = st.columns(2)
 
         with left:
 
-            st.write(
-                "**Property:**",
-                data["predicate"]
-            )
+            st.write("**Property:**", data["predicate"])
 
-            st.write(
-                "**Value:**",
-                data["value"]
-            )
+            st.write("**Value:**", data["value"])
 
             st.write(
                 "**Status:**",
@@ -548,15 +505,9 @@ def render_node_details(graph):
 
         with right:
 
-            st.write(
-                "**Context:**",
-                data["context"]
-            )
+            st.write("**Context:**", data["context"])
 
-            st.write(
-                "**Valid From:**",
-                data["valid_from"]
-            )
+            st.write("**Valid From:**", data["valid_from"])
 
             st.write(
                 "**Valid To:**",
@@ -631,9 +582,7 @@ def render_knowledge_graph():
 
     except Exception as error:
 
-        st.error(
-            f"Unable to build knowledge graph: {error}"
-        )
+        st.error(f"Unable to build knowledge graph: {error}")
 
         return
 
@@ -754,9 +703,7 @@ def render_knowledge_graph():
 
     except Exception as error:
 
-        st.error(
-            f"Graph visualization failed: {error}"
-        )
+        st.error(f"Graph visualization failed: {error}")
 
     render_graph_legend()
 

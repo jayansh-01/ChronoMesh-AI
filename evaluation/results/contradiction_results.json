@@ -1,0 +1,328 @@
+{
+    "evaluation": "contradiction_detection",
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "dataset_version": "0.1",
+    "summary": {
+        "total_cases": 15,
+        "accuracy": 0.8,
+        "macro_precision": 0.875,
+        "macro_recall": 0.8,
+        "macro_f1": 0.7802197802197802,
+        "per_class": {
+            "entailment": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 5,
+                "true_positive": 5,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "contradiction": {
+                "precision": 0.625,
+                "recall": 1.0,
+                "f1": 0.7692307692307693,
+                "support": 5,
+                "true_positive": 5,
+                "false_positive": 3,
+                "false_negative": 0
+            },
+            "neutral": {
+                "precision": 1.0,
+                "recall": 0.4,
+                "f1": 0.5714285714285715,
+                "support": 5,
+                "true_positive": 2,
+                "false_positive": 0,
+                "false_negative": 3
+            }
+        },
+        "correct_predictions": 12,
+        "incorrect_predictions": 3,
+        "successful_predictions": 15,
+        "runtime_errors": 0,
+        "prediction_coverage": 1.0,
+        "average_model_confidence": 0.9884806394577026,
+        "high_confidence_error_count": 3,
+        "high_confidence_error_ids": [
+            "NL011",
+            "NL013",
+            "NL014"
+        ],
+        "latency": {
+            "count": 15,
+            "average_ms": 459.0210528675622,
+            "minimum_ms": 19.185541998012923,
+            "maximum_ms": 5674.956500006374,
+            "median_ms": 27.051166995079257,
+            "p95_ms": 5674.956500006374
+        },
+        "latency_excluding_first_case": {
+            "count": 14,
+            "average_ms": 86.45423521478993,
+            "minimum_ms": 19.185541998012923,
+            "maximum_ms": 342.9621660034172,
+            "median_ms": 25.567374999809545,
+            "p95_ms": 342.9621660034172
+        },
+        "confusion_matrix": {
+            "entailment": {
+                "entailment": 5,
+                "contradiction": 0,
+                "neutral": 0
+            },
+            "contradiction": {
+                "entailment": 0,
+                "contradiction": 5,
+                "neutral": 0
+            },
+            "neutral": {
+                "entailment": 0,
+                "contradiction": 3,
+                "neutral": 2
+            }
+        }
+    },
+    "results": [
+        {
+            "id": "NL001",
+            "existing": "Server Atlas uses Python 3.11.",
+            "incoming": "Server Atlas uses Python 3.11.",
+            "expected": "entailment",
+            "predicted": "entailment",
+            "confidence": 0.9944315552711487,
+            "probabilities": {
+                "contradiction": 0.00044720980804413557,
+                "entailment": 0.9944315552711487,
+                "neutral": 0.005121274851262569
+            },
+            "correct": true,
+            "latency_ms": 5674.956500006374,
+            "error": null
+        },
+        {
+            "id": "NL002",
+            "existing": "Server Birch runs Ubuntu.",
+            "incoming": "Ubuntu is the operating system of Server Birch.",
+            "expected": "entailment",
+            "predicted": "entailment",
+            "confidence": 0.9982351064682007,
+            "probabilities": {
+                "contradiction": 0.0002612490497995168,
+                "entailment": 0.9982351064682007,
+                "neutral": 0.0015037155244499445
+            },
+            "correct": true,
+            "latency_ms": 342.9621660034172,
+            "error": null
+        },
+        {
+            "id": "NL003",
+            "existing": "Project Aurora is completed.",
+            "incoming": "Project Aurora is completed.",
+            "expected": "entailment",
+            "predicted": "entailment",
+            "confidence": 0.9942235350608826,
+            "probabilities": {
+                "contradiction": 0.00053120480151847,
+                "entailment": 0.9942235350608826,
+                "neutral": 0.005245271138846874
+            },
+            "correct": true,
+            "latency_ms": 31.462709011975676,
+            "error": null
+        },
+        {
+            "id": "NL004",
+            "existing": "Mira lives in Pune.",
+            "incoming": "Mira resides in Pune.",
+            "expected": "entailment",
+            "predicted": "entailment",
+            "confidence": 0.9982286095619202,
+            "probabilities": {
+                "contradiction": 0.00010130881128134206,
+                "entailment": 0.9982286095619202,
+                "neutral": 0.0016701493877917528
+            },
+            "correct": true,
+            "latency_ms": 20.539416989777237,
+            "error": null
+        },
+        {
+            "id": "NL005",
+            "existing": "Server Cedar has 32 GB of RAM.",
+            "incoming": "Server Cedar has 32 GB of RAM.",
+            "expected": "entailment",
+            "predicted": "entailment",
+            "confidence": 0.9932477474212646,
+            "probabilities": {
+                "contradiction": 0.000945867330301553,
+                "entailment": 0.9932477474212646,
+                "neutral": 0.0058064754121005535
+            },
+            "correct": true,
+            "latency_ms": 19.338792000780813,
+            "error": null
+        },
+        {
+            "id": "NL006",
+            "existing": "Server Atlas uses Python 3.11.",
+            "incoming": "Server Atlas does not use Python 3.11.",
+            "expected": "contradiction",
+            "predicted": "contradiction",
+            "confidence": 0.9997941851615906,
+            "probabilities": {
+                "contradiction": 0.9997941851615906,
+                "entailment": 7.042524521239102e-05,
+                "neutral": 0.0001353828702121973
+            },
+            "correct": true,
+            "latency_ms": 27.051166995079257,
+            "error": null
+        },
+        {
+            "id": "NL007",
+            "existing": "Project Aurora is completed.",
+            "incoming": "Project Aurora is not completed.",
+            "expected": "contradiction",
+            "predicted": "contradiction",
+            "confidence": 0.9998434782028198,
+            "probabilities": {
+                "contradiction": 0.9998434782028198,
+                "entailment": 7.160155655583367e-05,
+                "neutral": 8.484476711601019e-05
+            },
+            "correct": true,
+            "latency_ms": 202.70345799508505,
+            "error": null
+        },
+        {
+            "id": "NL008",
+            "existing": "Mira lives in Pune.",
+            "incoming": "Mira does not live in Pune.",
+            "expected": "contradiction",
+            "predicted": "contradiction",
+            "confidence": 0.9995556473731995,
+            "probabilities": {
+                "contradiction": 0.9995556473731995,
+                "entailment": 0.00014380757056642324,
+                "neutral": 0.0003005026374012232
+            },
+            "correct": true,
+            "latency_ms": 27.79308300523553,
+            "error": null
+        },
+        {
+            "id": "NL009",
+            "existing": "Server Birch runs Ubuntu.",
+            "incoming": "Server Birch does not run Ubuntu.",
+            "expected": "contradiction",
+            "predicted": "contradiction",
+            "confidence": 0.9997687935829163,
+            "probabilities": {
+                "contradiction": 0.9997687935829163,
+                "entailment": 9.270381997339427e-05,
+                "neutral": 0.00013852484698873013
+            },
+            "correct": true,
+            "latency_ms": 20.992792007746175,
+            "error": null
+        },
+        {
+            "id": "NL010",
+            "existing": "Server Cedar has 32 GB of RAM.",
+            "incoming": "Server Cedar does not have 32 GB of RAM.",
+            "expected": "contradiction",
+            "predicted": "contradiction",
+            "confidence": 0.9996132254600525,
+            "probabilities": {
+                "contradiction": 0.9996132254600525,
+                "entailment": 9.6004871011246e-05,
+                "neutral": 0.00029078155057504773
+            },
+            "correct": true,
+            "latency_ms": 19.210624988772906,
+            "error": null
+        },
+        {
+            "id": "NL011",
+            "existing": "Server Atlas uses Python 3.11.",
+            "incoming": "Server Birch uses Python 3.12.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.9852147698402405,
+            "probabilities": {
+                "contradiction": 0.9852147698402405,
+                "entailment": 0.0021494198590517044,
+                "neutral": 0.012635902501642704
+            },
+            "correct": false,
+            "latency_ms": 23.098874997231178,
+            "error": null
+        },
+        {
+            "id": "NL012",
+            "existing": "Server Atlas uses Python 3.11.",
+            "incoming": "Server Atlas has 32 GB of RAM.",
+            "expected": "neutral",
+            "predicted": "neutral",
+            "confidence": 0.9985602498054504,
+            "probabilities": {
+                "contradiction": 0.0013645919971168041,
+                "entailment": 7.512367301387712e-05,
+                "neutral": 0.9985602498054504
+            },
+            "correct": true,
+            "latency_ms": 19.185541998012923,
+            "error": null
+        },
+        {
+            "id": "NL013",
+            "existing": "Mira lives in Pune.",
+            "incoming": "Mira prefers Java.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.870493471622467,
+            "probabilities": {
+                "contradiction": 0.870493471622467,
+                "entailment": 0.0017725923098623753,
+                "neutral": 0.12773387134075165
+            },
+            "correct": false,
+            "latency_ms": 250.63958400278352,
+            "error": null
+        },
+        {
+            "id": "NL014",
+            "existing": "Project Aurora is completed.",
+            "incoming": "Project Beacon is pending.",
+            "expected": "neutral",
+            "predicted": "contradiction",
+            "confidence": 0.9966957569122314,
+            "probabilities": {
+                "contradiction": 0.9966957569122314,
+                "entailment": 3.898997965734452e-05,
+                "neutral": 0.0032653335947543383
+            },
+            "correct": false,
+            "latency_ms": 24.083583004539832,
+            "error": null
+        },
+        {
+            "id": "NL015",
+            "existing": "Server Cedar has 32 GB of RAM.",
+            "incoming": "Server Cedar runs Ubuntu.",
+            "expected": "neutral",
+            "predicted": "neutral",
+            "confidence": 0.9993034601211548,
+            "probabilities": {
+                "contradiction": 0.0005906817386858165,
+                "entailment": 0.00010589793237159029,
+                "neutral": 0.9993034601211548
+            },
+            "correct": true,
+            "latency_ms": 181.2975000066217,
+            "error": null
+        }
+    ]
+}

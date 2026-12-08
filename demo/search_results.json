@@ -1,0 +1,734 @@
+{
+  "scenario": "Project Orion Infrastructure Management",
+  "semantic_summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  "temporal_summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "semantic_results": [
+    {
+      "query_id": 1,
+      "query": "Which Python version does Server Atlas use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected": "3.13",
+      "actual": "3.13",
+      "returned_count": 5,
+      "returned_memories": [
+        {
+          "id": 17,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.13",
+          "content": "Server Atlas migrated to Python 3.13.",
+          "source": "Verified software migration report",
+          "confidence": 0.98,
+          "context": "production",
+          "valid_from": "2026-11-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 20:58:17",
+          "similarity": 0.8007421493530273,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.8764452896118164
+        },
+        {
+          "id": 3,
+          "subject": "Server Atlas",
+          "predicate": "operating system",
+          "object": "Ubuntu",
+          "content": "Server Atlas uses Ubuntu.",
+          "source": "System configuration report",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.7305417060852051,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.828325023651123
+        },
+        {
+          "id": 2,
+          "subject": "Server Atlas",
+          "predicate": "ram capacity",
+          "object": "32 GB",
+          "content": "Server Atlas has 32 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.5548433065414429,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.7229059839248657
+        },
+        {
+          "id": 4,
+          "subject": "Server Birch",
+          "predicate": "python version",
+          "object": "3.11",
+          "content": "Server Birch uses Python 3.11.",
+          "source": "Database team report",
+          "confidence": 0.92,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.6439140439033508,
+          "entity_match": 0,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.5703484263420106
+        },
+        {
+          "id": 7,
+          "subject": "Server Cedar",
+          "predicate": "python version",
+          "object": "3.12",
+          "content": "Server Cedar uses Python 3.12.",
+          "source": "Analytics team report",
+          "confidence": 0.9,
+          "context": "production",
+          "valid_from": "2026-09-05",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.5852378010749817,
+          "entity_match": 0,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.531142680644989
+        }
+      ],
+      "latency_ms": 4384.1796,
+      "passed": true
+    },
+    {
+      "query_id": 2,
+      "query": "Which Python version did Server Atlas use?",
+      "context": "production",
+      "target_date": "2026-10-15",
+      "expected": "3.12",
+      "actual": "3.12",
+      "returned_count": 5,
+      "returned_memories": [
+        {
+          "id": 1,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.12",
+          "content": "Server Atlas uses Python 3.12.",
+          "source": "Verified deployment report",
+          "confidence": 0.94,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": "2026-11-01",
+          "status": "historical",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.9295514822006226,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.9457308893203735
+        },
+        {
+          "id": 3,
+          "subject": "Server Atlas",
+          "predicate": "operating system",
+          "object": "Ubuntu",
+          "content": "Server Atlas uses Ubuntu.",
+          "source": "System configuration report",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.7297512292861938,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.8278507375717163
+        },
+        {
+          "id": 2,
+          "subject": "Server Atlas",
+          "predicate": "ram capacity",
+          "object": "32 GB",
+          "content": "Server Atlas has 32 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.553461492061615,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.7220768952369689
+        },
+        {
+          "id": 4,
+          "subject": "Server Birch",
+          "predicate": "python version",
+          "object": "3.11",
+          "content": "Server Birch uses Python 3.11.",
+          "source": "Database team report",
+          "confidence": 0.92,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.6475710868835449,
+          "entity_match": 0,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.572542652130127
+        },
+        {
+          "id": 7,
+          "subject": "Server Cedar",
+          "predicate": "python version",
+          "object": "3.12",
+          "content": "Server Cedar uses Python 3.12.",
+          "source": "Analytics team report",
+          "confidence": 0.9,
+          "context": "production",
+          "valid_from": "2026-09-05",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.5843440890312195,
+          "entity_match": 0,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.5306064534187317
+        }
+      ],
+      "latency_ms": 191.6017,
+      "passed": true
+    },
+    {
+      "query_id": 3,
+      "query": "Which Python version does Server Atlas use?",
+      "context": "testing",
+      "target_date": "2026-12-06",
+      "expected": "3.14",
+      "actual": "3.14",
+      "returned_count": 1,
+      "returned_memories": [
+        {
+          "id": 9,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.14",
+          "content": "Server Atlas uses Python 3.14.",
+          "source": "Testing environment report",
+          "confidence": 0.93,
+          "context": "testing",
+          "valid_from": "2026-10-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.9266567230224609,
+          "entity_match": 1,
+          "matched_entities": [
+            "server atlas"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.9419940338134767
+        }
+      ],
+      "latency_ms": 17.0596,
+      "passed": true
+    },
+    {
+      "query_id": 4,
+      "query": "How much memory does Server Birch have?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected": "64 GB",
+      "actual": "64 GB",
+      "returned_count": 5,
+      "returned_memories": [
+        {
+          "id": 5,
+          "subject": "Server Birch",
+          "predicate": "ram capacity",
+          "object": "64 GB",
+          "content": "Server Birch has 64 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.96,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.8648101091384888,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.9108860654830933
+        },
+        {
+          "id": 6,
+          "subject": "Server Birch",
+          "predicate": "database version",
+          "object": "PostgreSQL 16",
+          "content": "Server Birch uses PostgreSQL 16.",
+          "source": "Database configuration report",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.6039566993713379,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.7523740196228028
+        },
+        {
+          "id": 4,
+          "subject": "Server Birch",
+          "predicate": "python version",
+          "object": "3.11",
+          "content": "Server Birch uses Python 3.11.",
+          "source": "Database team report",
+          "confidence": 0.92,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.5003154277801514,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.6841892566680909
+        },
+        {
+          "id": 8,
+          "subject": "Server Cedar",
+          "predicate": "ram capacity",
+          "object": "16 GB",
+          "content": "Server Cedar has 16 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.94,
+          "context": "production",
+          "valid_from": "2026-09-05",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.7355049252510071,
+          "entity_match": 0,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.6293029551506042
+        },
+        {
+          "id": 2,
+          "subject": "Server Atlas",
+          "predicate": "ram capacity",
+          "object": "32 GB",
+          "content": "Server Atlas has 32 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.62013179063797,
+          "entity_match": 0,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.5620790743827819
+        }
+      ],
+      "latency_ms": 140.3822,
+      "passed": true
+    },
+    {
+      "query_id": 5,
+      "query": "What database does Server Birch use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected": "PostgreSQL 16",
+      "actual": "PostgreSQL 16",
+      "returned_count": 5,
+      "returned_memories": [
+        {
+          "id": 6,
+          "subject": "Server Birch",
+          "predicate": "database version",
+          "object": "PostgreSQL 16",
+          "content": "Server Birch uses PostgreSQL 16.",
+          "source": "Database configuration report",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.7934036254882812,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.8660421752929688
+        },
+        {
+          "id": 5,
+          "subject": "Server Birch",
+          "predicate": "ram capacity",
+          "object": "64 GB",
+          "content": "Server Birch has 64 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.96,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.6319765448570251,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.7711859269142152
+        },
+        {
+          "id": 4,
+          "subject": "Server Birch",
+          "predicate": "python version",
+          "object": "3.11",
+          "content": "Server Birch uses Python 3.11.",
+          "source": "Database team report",
+          "confidence": 0.92,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.6162487268447876,
+          "entity_match": 1,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.7537492361068725
+        },
+        {
+          "id": 8,
+          "subject": "Server Cedar",
+          "predicate": "ram capacity",
+          "object": "16 GB",
+          "content": "Server Cedar has 16 GB RAM.",
+          "source": "Infrastructure inventory",
+          "confidence": 0.94,
+          "context": "production",
+          "valid_from": "2026-09-05",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.4699234068393707,
+          "entity_match": 0,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.4699540441036224
+        },
+        {
+          "id": 3,
+          "subject": "Server Atlas",
+          "predicate": "operating system",
+          "object": "Ubuntu",
+          "content": "Server Atlas uses Ubuntu.",
+          "source": "System configuration report",
+          "confidence": 0.95,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28",
+          "similarity": 0.4149055778980255,
+          "entity_match": 0,
+          "matched_entities": [
+            "server birch"
+          ],
+          "ranking_mode": "ENTITY_AWARE",
+          "ranking_score": 0.4389433467388153
+        }
+      ],
+      "latency_ms": 194.7985,
+      "passed": true
+    },
+    {
+      "query_id": 6,
+      "query": "Which Python version does Server Neptune use?",
+      "context": "production",
+      "target_date": "2026-12-06",
+      "expected": "Empty result",
+      "actual": "Empty result",
+      "returned_count": 0,
+      "returned_memories": [],
+      "latency_ms": 0.9743,
+      "passed": true
+    }
+  ],
+  "temporal_results": [
+    {
+      "name": "Current production",
+      "date": "2026-12-06",
+      "context": "production",
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.13"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 17,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.13",
+          "content": "Server Atlas migrated to Python 3.13.",
+          "source": "Verified software migration report",
+          "confidence": 0.98,
+          "context": "production",
+          "valid_from": "2026-11-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 20:58:17"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Early historical knowledge",
+      "date": "2026-08-15",
+      "context": "production",
+      "expected": [
+        "3.11"
+      ],
+      "actual": [
+        "3.11"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 20,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.11",
+          "content": "Server Atlas used Python 3.11.",
+          "source": "Archived deployment report",
+          "confidence": 0.9,
+          "context": "production",
+          "valid_from": "2026-08-01",
+          "valid_to": "2026-09-01",
+          "status": "historical",
+          "created_at": "2026-12-06 20:58:17"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "October historical knowledge",
+      "date": "2026-10-15",
+      "context": "production",
+      "expected": [
+        "3.12"
+      ],
+      "actual": [
+        "3.12"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 1,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.12",
+          "content": "Server Atlas uses Python 3.12.",
+          "source": "Verified deployment report",
+          "confidence": 0.94,
+          "context": "production",
+          "valid_from": "2026-09-01",
+          "valid_to": "2026-11-01",
+          "status": "historical",
+          "created_at": "2026-12-06 19:26:28"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Replacement date boundary",
+      "date": "2026-11-01",
+      "context": "production",
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.13"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 17,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.13",
+          "content": "Server Atlas migrated to Python 3.13.",
+          "source": "Verified software migration report",
+          "confidence": 0.98,
+          "context": "production",
+          "valid_from": "2026-11-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 20:58:17"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Testing context",
+      "date": "2026-12-06",
+      "context": "testing",
+      "expected": [
+        "3.14"
+      ],
+      "actual": [
+        "3.14"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 9,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.14",
+          "content": "Server Atlas uses Python 3.14.",
+          "source": "Testing environment report",
+          "confidence": 0.93,
+          "context": "testing",
+          "valid_from": "2026-10-01",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 19:26:28"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Development context",
+      "date": "2026-12-06",
+      "context": "development",
+      "expected": [
+        "3.14"
+      ],
+      "actual": [
+        "3.14"
+      ],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [
+        {
+          "id": 18,
+          "subject": "Server Atlas",
+          "predicate": "python version",
+          "object": "3.14",
+          "content": "Server Atlas uses Python 3.14.",
+          "source": "Development team report",
+          "confidence": 0.93,
+          "context": "development",
+          "valid_from": "2026-11-05",
+          "valid_to": null,
+          "status": "active",
+          "created_at": "2026-12-06 20:58:17"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Before all recorded knowledge",
+      "date": "2026-07-01",
+      "context": "production",
+      "expected": [],
+      "actual": [],
+      "status_valid": true,
+      "context_valid": true,
+      "subject_valid": true,
+      "returned_memories": [],
+      "passed": true
+    }
+  ],
+  "historical_overlaps": []
+}

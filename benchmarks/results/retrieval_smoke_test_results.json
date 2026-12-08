@@ -1,0 +1,210 @@
+{
+    "benchmark": "chronomesh_retrieval_scalability",
+    "timestamp": "2026-12-06T07:37:42.435824+00:00",
+    "system": {
+        "operating_system": "Darwin",
+        "os_version": "25.6.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "architecture": "arm64",
+        "processor": "Apple M1",
+        "physical_cpu_cores": 8,
+        "logical_cpu_cores": 8,
+        "total_ram_gib": 8.0,
+        "available_ram_gib": 1.66,
+        "python_version": "3.12.5"
+    },
+    "model_loading_ms": 2696.7058750014985,
+    "methodology": {
+        "dataset_sizes": [
+            10,
+            50
+        ],
+        "measured_queries_per_size": 3,
+        "warmup_queries_per_size": 1,
+        "temporary_database": true,
+        "top_k": 5,
+        "min_similarity": 0.3,
+        "as_of": "2026-12-05",
+        "context": "production",
+        "synthetic_dataset": true,
+        "memory_measurement": "Sampled process RSS in MiB",
+        "percentile_method": "nearest_rank"
+    },
+    "results": [
+        {
+            "dataset_size": 10,
+            "measured_queries": 3,
+            "warmup_queries": 1,
+            "hit_at_1": 1.0,
+            "correct_queries": 3,
+            "retrieval_latency": {
+                "total_runs": 3,
+                "average_ms": 115.50112499874861,
+                "median_ms": 117.48629200155847,
+                "minimum_ms": 109.52212499978486,
+                "maximum_ms": 119.4949579949025,
+                "p95_ms": 119.4949579949025,
+                "standard_deviation_ms": 5.274468267883558,
+                "throughput_per_second": 8.657924327670699
+            },
+            "database_latency": {
+                "total_runs": 3,
+                "average_ms": 0.35102766802689683,
+                "median_ms": 0.3325830039102584,
+                "minimum_ms": 0.3175830061081797,
+                "maximum_ms": 0.40291699406225234,
+                "p95_ms": 0.40291699406225234,
+                "standard_deviation_ms": 0.04555904521407533,
+                "throughput_per_second": 2848.7782903864345
+            },
+            "abstention": {
+                "accuracy": 1.0,
+                "correct_queries": 3,
+                "latency": {
+                    "total_runs": 3,
+                    "average_ms": 0.43336133724854636,
+                    "median_ms": 0.37066701042931527,
+                    "minimum_ms": 0.3633330052252859,
+                    "maximum_ms": 0.566083996091038,
+                    "p95_ms": 0.566083996091038,
+                    "standard_deviation_ms": 0.11499967406800983,
+                    "throughput_per_second": 2307.543184053054
+                },
+                "embedding_calls": [
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "memory": {
+                "before_warmup_mib": 262.78125,
+                "after_benchmark_mib": 264.375,
+                "maximum_sampled_rss_mib": 264.375
+            },
+            "average_embedding_calls": 11.0,
+            "individual_results": [
+                {
+                    "query": "Which Python version does Server Node0001 use?",
+                    "expected_subject": "Server Node0001",
+                    "expected_object": "3.9",
+                    "retrieved_subject": "Server Node0001",
+                    "retrieved_object": "3.9",
+                    "hit_at_1": true,
+                    "latency_ms": 109.52212499978486,
+                    "embedding_calls": 11,
+                    "process_rss_mib": 263.71875
+                },
+                {
+                    "query": "Which Python version does Server Node0005 use?",
+                    "expected_subject": "Server Node0005",
+                    "expected_object": "3.13",
+                    "retrieved_subject": "Server Node0005",
+                    "retrieved_object": "3.13",
+                    "hit_at_1": true,
+                    "latency_ms": 117.48629200155847,
+                    "embedding_calls": 11,
+                    "process_rss_mib": 264.0625
+                },
+                {
+                    "query": "Which Python version does Server Node0010 use?",
+                    "expected_subject": "Server Node0010",
+                    "expected_object": "3.13",
+                    "retrieved_subject": "Server Node0010",
+                    "retrieved_object": "3.13",
+                    "hit_at_1": true,
+                    "latency_ms": 119.4949579949025,
+                    "embedding_calls": 11,
+                    "process_rss_mib": 264.375
+                }
+            ]
+        },
+        {
+            "dataset_size": 50,
+            "measured_queries": 3,
+            "warmup_queries": 1,
+            "hit_at_1": 1.0,
+            "correct_queries": 3,
+            "retrieval_latency": {
+                "total_runs": 3,
+                "average_ms": 546.0521946709681,
+                "median_ms": 536.8650830059778,
+                "minimum_ms": 480.3699590120232,
+                "maximum_ms": 620.9215419949032,
+                "p95_ms": 620.9215419949032,
+                "standard_deviation_ms": 70.72474203068616,
+                "throughput_per_second": 1.8313267664871578
+            },
+            "database_latency": {
+                "total_runs": 3,
+                "average_ms": 0.7814443379174918,
+                "median_ms": 0.8342920045834035,
+                "minimum_ms": 0.6680829974357039,
+                "maximum_ms": 0.841958011733368,
+                "p95_ms": 0.841958011733368,
+                "standard_deviation_ms": 0.09824859822550505,
+                "throughput_per_second": 1279.6816759398982
+            },
+            "abstention": {
+                "accuracy": 1.0,
+                "correct_queries": 3,
+                "latency": {
+                    "total_runs": 3,
+                    "average_ms": 1.0561113303992897,
+                    "median_ms": 0.9795419900910929,
+                    "minimum_ms": 0.9286670101573691,
+                    "maximum_ms": 1.2601249909494072,
+                    "p95_ms": 1.2601249909494072,
+                    "standard_deviation_ms": 0.17850279035384328,
+                    "throughput_per_second": 946.8698717794501
+                },
+                "embedding_calls": [
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "memory": {
+                "before_warmup_mib": 265.75,
+                "after_benchmark_mib": 268.734375,
+                "maximum_sampled_rss_mib": 268.734375
+            },
+            "average_embedding_calls": 51.0,
+            "individual_results": [
+                {
+                    "query": "Which Python version does Server Node0001 use?",
+                    "expected_subject": "Server Node0001",
+                    "expected_object": "3.9",
+                    "retrieved_subject": "Server Node0001",
+                    "retrieved_object": "3.9",
+                    "hit_at_1": true,
+                    "latency_ms": 536.8650830059778,
+                    "embedding_calls": 51,
+                    "process_rss_mib": 268.203125
+                },
+                {
+                    "query": "Which Python version does Server Node0025 use?",
+                    "expected_subject": "Server Node0025",
+                    "expected_object": "3.13",
+                    "retrieved_subject": "Server Node0025",
+                    "retrieved_object": "3.13",
+                    "hit_at_1": true,
+                    "latency_ms": 480.3699590120232,
+                    "embedding_calls": 51,
+                    "process_rss_mib": 268.421875
+                },
+                {
+                    "query": "Which Python version does Server Node0050 use?",
+                    "expected_subject": "Server Node0050",
+                    "expected_object": "3.13",
+                    "retrieved_subject": "Server Node0050",
+                    "retrieved_object": "3.13",
+                    "hit_at_1": true,
+                    "latency_ms": 620.9215419949032,
+                    "embedding_calls": 51,
+                    "process_rss_mib": 268.703125
+                }
+            ]
+        }
+    ],
+    "errors": []
+}
